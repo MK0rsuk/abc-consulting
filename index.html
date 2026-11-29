@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ABC КОНСАЛТИНГ — профессиональная разработка паспортов безопасности, антитеррористическая защищённость, аккредитация ПТБ и нормативная документация под ключ с согласованием в госорганах.">
+  <!-- При необходимости вставьте сюда мета-тег подтверждения прав из Яндекс.Вебмастера:
+  <meta name="yandex-verification" content="ВАШ_КОД_ПОДТВЕРЖДЕНИЯ">
+  -->
+  <title>ABC КОНСАЛТИНГ — Паспорта безопасности и нормативная документация</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+
+  <!-- Яндекс.Метрика: замените ВАШ_НОМЕР_СЧЕТЧИКА на реальный ID счётчика из кабинета Яндекса -->
+  <script type="text/javascript">
+    window.YM_COUNTER_ID = 0; // Укажите ваш числовой ID счётчика Яндекс.Метрики, например: 98765432
+    if (window.YM_COUNTER_ID) {
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+      (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+      ym(window.YM_COUNTER_ID, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+      });
+    }
+  </script>
+</head>
+<body id="top">
+  <!-- Шапка сайта в стиле Apex Strategy (прозрачная поверх фона Hero) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="ABC КОНСАЛТИНГ — На главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19 4L34 32H26.5L19 17.5L11.5 32H4L19 4Z" fill="#FFFFFF"/>
+            <path d="M19 17.5L24.5 28H13.5L19 17.5Z" fill="#638CA6"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-title">ABC</span>
+          <span class="logo-subtitle">КОНСАЛТИНГ</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="#services" class="nav-link">Услуги</a></li>
+          <li><a href="#objects" class="nav-link">Направления</a></li>
+          <li><a href="#stages" class="nav-link">Этапы работы</a></li>
+          <li><a href="#faq" class="nav-link">Вопросы</a></li>
+          <li><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79081403390" class="header-phone" data-ym-goal="click_phone">
+          <span>+7 (908) 140-33-90</span>
+        </a>
+        <button type="button" class="btn btn-steel btn-sm" data-open-modal data-service="Расчёт стоимости" data-ym-goal="open_modal_header">Заказать расчёт</button>
+        <button
+          type="button"
+          class="burger-btn"
+          id="burgerBtn"
+          aria-label="Открыть меню навигации"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Полноэкранное стильное двухколоночное меню -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Меню сайта">
+    <div class="mobile-menu-topbar">
+      <div class="container mobile-menu-topbar-inner">
+        <button type="button" class="mobile-menu-close" id="mobileMenuClose" aria-label="Закрыть меню">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <a href="#top" class="logo mobile-menu-logo" aria-label="ABC КОНСАЛТИНГ — На главную">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19 4L34 32H26.5L19 17.5L11.5 32H4L19 4Z" fill="#18263B"/>
+              <path d="M19 17.5L24.5 28H13.5L19 17.5Z" fill="#638CA6"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-title">ABC</span>
+            <span class="logo-subtitle">КОНСАЛТИНГ</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container mobile-menu-inner">
+      <div class="mega-menu-layout">
+        <!-- Левая колонка: крупные разделы + дополнительные пункты -->
+        <nav class="mega-menu-primary" aria-label="Основные разделы">
+          <ul class="mega-primary-list">
+            <li>
+              <a href="#services" class="mega-primary-link is-active" data-menu-panel="panel-services">Услуги</a>
+            </li>
+            <li>
+              <a href="#objects" class="mega-primary-link" data-menu-panel="panel-objects">Направления</a>
+            </li>
+            <li>
+              <a href="#stages" class="mega-primary-link" data-menu-panel="panel-stages">О компании</a>
+            </li>
+          </ul>
+
+          <ul class="mega-secondary-list">
+            <li><a href="#stages" class="mega-secondary-link">Этапы работы</a></li>
+            <li><a href="#faq" class="mega-secondary-link">Частые вопросы (FAQ)</a></li>
+            <li><a href="#contacts" class="mega-secondary-link">Контакты и реквизиты</a></li>
+          </ul>
+
+          <ul class="mega-tertiary-list">
+            <li><a href="privacy.html" class="mega-tertiary-link">Политика конфиденциальности</a></li>
+            <li><a href="mailto:inkot.abc@yandex.ru" class="mega-tertiary-link" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a></li>
+          </ul>
+        </nav>
+
+        <!-- Центральная колонка: подпункты выбранного раздела -->
+        <div class="mega-menu-subcolumns">
+          <div class="mega-subpanel is-active" id="panel-services">
+            <span class="mega-panel-caption">Услуги и документация</span>
+            <ul class="mega-sub-list">
+              <li><a href="#services" class="mega-sub-link is-highlighted">Паспорта безопасности и АТЗ</a></li>
+              <li><a href="#services" class="mega-sub-link">Аккредитация подразделений ПТБ</a></li>
+              <li><a href="#services" class="mega-sub-link">Нормативная база и регламенты</a></li>
+            </ul>
+          </div>
+
+          <div class="mega-subpanel" id="panel-objects">
+            <span class="mega-panel-caption">Категории объектов</span>
+            <ul class="mega-sub-list">
+              <li><a href="#objects" class="mega-sub-link is-highlighted">Торговые и общественные объекты</a></li>
+              <li><a href="#objects" class="mega-sub-link">Транспортная безопасность (ПТБ)</a></li>
+              <li><a href="#objects" class="mega-sub-link">Административные и офисные здания</a></li>
+              <li><a href="#objects" class="mega-sub-link">Образовательные и медицинские учреждения</a></li>
+              <li><a href="#objects" class="mega-sub-link">Гостиницы, отели и спортивные комплексы</a></li>
+            </ul>
+          </div>
+
+          <div class="mega-subpanel" id="panel-stages">
+            <span class="mega-panel-caption">ABC КОНСАЛТИНГ</span>
+            <ul class="mega-sub-list">
+              <li><a href="#stages" class="mega-sub-link is-highlighted">Опыт работы с 2018 года</a></li>
+              <li><a href="#stages" class="mega-sub-link">Работаем по всей территории РФ</a></li>
+              <li><a href="#stages" class="mega-sub-link">Порядок и этапы разработки</a></li>
+              <li><a href="#faq" class="mega-sub-link">Ответы на частые вопросы</a></li>
+              <li><a href="#contacts" class="mega-sub-link">Реквизиты и обратная связь</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Правая карточка с кнопками «Заказать расчёт» и «Позвонить» -->
+        <aside class="mega-menu-card" aria-label="Быстрая связь и расчёт">
+          <span class="mega-card-eyebrow">Работаем по всей РФ · с 2018 года</span>
+          <h3 class="mega-card-title">Нужен расчёт или консультация?</h3>
+          <p class="mega-card-text">Пн–Пт: 08:00 – 18:00. Подскажем по срокам, требованиям и стоимости под ваш объект.</p>
+          <div class="mega-card-actions">
+            <button type="button" class="btn btn-steel btn-block" data-open-modal data-service="Расчёт стоимости" data-ym-goal="open_modal_mobile">
+              Заказать расчёт
+            </button>
+            <a href="tel:+79081403390" class="btn btn-outline-dark btn-block" data-ym-goal="click_phone_mobile">
+              Позвонить: +7 (908) 140-33-90
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Первый экран (Hero) с панорамным фоном делового центра и плавной аркой -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <p class="hero-kicker">ABC КОНСАЛТИНГ · Работаем с 2018 года по всей России</p>
+          <h1 class="hero-title">
+            Разработка паспортов безопасности под ключ
+          </h1>
+          <p class="hero-subtitle">
+            Подготовка нормативной документации, обеспечение антитеррористической защищённости и аккредитация ПТБ с согласованием в государственных органах.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-steel btn-lg" data-open-modal data-service="Паспорт безопасности" data-ym-goal="open_modal_hero">
+              Заказать расчёт
+            </button>
+            <a href="tel:+79081403390" class="btn btn-glass btn-lg" data-ym-goal="click_phone_hero">
+              Позвонить нам
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Плавная светлая арка-переход -->
+      <div class="hero-arch" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,110 C420,10 1020,10 1440,110 L1440,110 L0,110 Z" fill="#F2F4F7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Блок 3 выступающих карточек услуг -->
+    <section class="overlap-cards-section" id="services">
+      <div class="container">
+        <div class="overlap-grid">
+          <!-- Карточка 1 -->
+          <article class="executive-card reveal">
+            <div class="executive-icon" aria-hidden="true">
+              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                <circle cx="21" cy="21" r="14" stroke="#4D6B82" stroke-width="1.5"/>
+                <circle cx="21" cy="21" r="8.5" stroke="#4D6B82" stroke-width="1.5"/>
+                <circle cx="21" cy="21" r="3" stroke="#4D6B82" stroke-width="1.5"/>
+                <path d="M27.5 14.5L35 7M35 7H30.5M35 7V11.5" stroke="#4D6B82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h2 class="executive-card-title">Паспорта безопасности</h2>
+            <p class="executive-card-desc">
+              Разработка паспортов безопасности объектов и территорий, категорирование, обследование и согласование в госорганах по всей РФ.
+            </p>
+            <button type="button" class="btn btn-steel btn-card" data-open-modal data-service="Паспорта безопасности и антитеррористическая защищённость" data-ym-goal="order_service_passport">
+              Подробнее
+            </button>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="executive-card reveal">
+            <div class="executive-icon" aria-hidden="true">
+              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                <circle cx="19" cy="19" r="11" stroke="#4D6B82" stroke-width="1.5"/>
+                <path d="M27.5 27.5L35 35" stroke="#4D6B82" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h2 class="executive-card-title">Аккредитация ПТБ</h2>
+            <p class="executive-card-desc">
+              Подготовка полного комплекта документов и сопровождение юридических лиц при аккредитации подразделений транспортной безопасности.
+            </p>
+            <button type="button" class="btn btn-steel btn-card" data-open-modal data-service="Аккредитация в качестве подразделения транспортной безопасности (ПТБ)" data-ym-goal="order_service_ptb">
+              Подробнее
+            </button>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="executive-card reveal">
+            <div class="executive-icon" aria-hidden="true">
+              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                <circle cx="21" cy="21" r="6" stroke="#4D6B82" stroke-width="1.5"/>
+                <path d="M21 7V10.5M21 31.5V35M7 21H10.5M31.5 21H35M11.1 11.1L13.6 13.6M28.4 28.4L30.9 30.9M30.9 11.1L28.4 13.6M13.6 28.4L11.1 30.9" stroke="#4D6B82" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="21" cy="21" r="10.5" stroke="#4D6B82" stroke-width="1.5" stroke-dasharray="3 3"/>
+              </svg>
+            </div>
+            <h2 class="executive-card-title">Нормативная база</h2>
+            <p class="executive-card-desc">
+              Оценка уязвимости, разработка регламентов, планов обеспечения безопасности и инструкций в строгом соответствии с требованиями закона.
+            </p>
+            <button type="button" class="btn btn-navy btn-card" data-open-modal data-service="Оценка уязвимости и нормативная документация" data-ym-goal="order_service_docs">
+              Подробнее
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Светлая секция «НАШ ПОДХОД И ЭТАПЫ РАБОТЫ» -->
+    <section class="focus-section" id="stages">
+      <div class="container">
+        <div class="section-center-header reveal">
+          <span class="eyebrow-muted">НАШ ПОДХОД И ЭТАПЫ РАБОТЫ</span>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-item reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M8 26L18 16L22 20L29 11" stroke="#638CA6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M23 11H29V17" stroke="#638CA6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="focus-title">Опыт с 2018 года</h3>
+            <p class="focus-desc">
+              Успешно разрабатываем документацию и сопровождаем согласование для объектов по всей территории РФ.
+            </p>
+            <button type="button" class="btn btn-subtle" data-open-modal data-service="Этап 1: Заявка и консультация">Подробнее</button>
+          </article>
+
+          <article class="focus-item reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M20 6L10 20H18L16 30L26 16H18L20 6Z" fill="#638CA6"/>
+              </svg>
+            </div>
+            <h3 class="focus-title">Короткие сроки</h3>
+            <p class="focus-desc">
+              Оперативный сбор исходных сведений, обследование объекта и подготовка полного пакета документов.
+            </p>
+            <button type="button" class="btn btn-subtle" data-open-modal data-service="Уточнить сроки разработки">Подробнее</button>
+          </article>
+
+          <article class="focus-item reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M18 7C13.03 7 9 11.03 9 16C9 19.28 10.76 22.15 13.4 23.72C13.78 23.95 14 24.36 14 24.8V26H22V24.8C22 24.36 22.22 23.95 22.6 23.72C25.24 22.15 27 19.28 27 16C27 11.03 22.97 7 18 7Z" fill="#638CA6"/>
+                <path d="M14.5 29H21.5M15.5 31.5H20.5" stroke="#4D6B82" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="focus-title">До утверждения</h3>
+            <p class="focus-desc">
+              Берём на себя взаимодействие с ведомствами, отрабатываем замечания и доводим проект до подписи.
+            </p>
+            <button type="button" class="btn btn-subtle" data-open-modal data-service="Сопровождение согласования в госорганах">Подробнее</button>
+          </article>
+
+          <article class="focus-item reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="18" r="11" stroke="#638CA6" stroke-width="1.6"/>
+                <path d="M18 7V18L25.8 25.8" stroke="#638CA6" stroke-width="1.6"/>
+                <path d="M18 18L28.5 14.5" stroke="#638CA6" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h3 class="focus-title">Точный расчёт</h3>
+            <p class="focus-desc">
+              Индивидуальная оценка стоимости без скрытых доплат под специфику вашего объекта или компании.
+            </p>
+            <button type="button" class="btn btn-subtle" data-open-modal data-service="Индивидуальный расчёт стоимости">Подробнее</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Темно-синяя секция «НАПРАВЛЕНИЯ И ОБЪЕКТЫ» -->
+    <section class="dark-projects-section" id="objects">
+      <div class="container">
+        <div class="section-center-header reveal">
+          <h2 class="dark-section-title">НАПРАВЛЕНИЯ И ОБЪЕКТЫ</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Карточка направления 1 -->
+          <article class="project-card reveal">
+            <div class="project-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                alt="Торговые и общественные объекты"
+                loading="lazy"
+                onerror="this.src='https://placehold.co/800x450/1b2d48/ffffff?text=Торговые+объекты'"
+              >
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">Торговые и общественные объекты</h3>
+              <p class="project-card-desc">
+                Торговые центры, магазины, бизнес-центры, объекты сферы услуг и массового пребывания людей.
+              </p>
+              <button type="button" class="btn btn-steel btn-card" data-open-modal data-object="Торговый или общественный объект" data-service="Паспорт безопасности" data-ym-goal="object_trade">
+                Рассчитать
+              </button>
+            </div>
+          </article>
+
+          <!-- Карточка направления 2 -->
+          <article class="project-card reveal">
+            <div class="project-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+                alt="Транспортная безопасность и ПТБ"
+                loading="lazy"
+                onerror="this.src='https://placehold.co/800x450/1b2d48/ffffff?text=Аккредитация+ПТБ'"
+              >
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">Транспортная безопасность (ПТБ)</h3>
+              <p class="project-card-desc">
+                Подготовка юридических лиц и полное сопровождение процедуры аккредитации подразделений ПТБ.
+              </p>
+              <button type="button" class="btn btn-steel btn-card" data-open-modal data-object="Транспортная безопасность (ПТБ)" data-service="Аккредитация в качестве подразделения транспортной безопасности (ПТБ)" data-ym-goal="object_ptb">
+                Рассчитать
+              </button>
+            </div>
+          </article>
+
+          <!-- Карточка направления 3 -->
+          <article class="project-card reveal">
+            <div class="project-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80"
+                alt="Учреждения и организации"
+                loading="lazy"
+                onerror="this.src='https://placehold.co/800x450/1b2d48/ffffff?text=Учреждения+и+организации'"
+              >
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-card-title">Учреждения и организации</h3>
+              <p class="project-card-desc">
+                Административные здания, образовательные, медицинские учреждения, гостиницы и спортивные комплексы.
+              </p>
+              <button type="button" class="btn btn-steel btn-card" data-open-modal data-object="Организация или учреждение" data-service="Паспорт безопасности" data-ym-goal="object_org">
+                Рассчитать
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок «Частые вопросы (FAQ)» -->
+    <section class="section section-light" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro reveal">
+            <span class="eyebrow-muted">ЧАСТЫЕ ВОПРОСЫ</span>
+            <h2 class="section-title">Ответы на популярные вопросы</h2>
+            <p class="section-subtitle">
+              Кратко отвечаем на частые вопросы заказчиков по разработке, срокам и согласованию документации.
+            </p>
+            <div class="faq-callout">
+              <strong>Нужна консультация специалиста?</strong>
+              <p>Позвоните нам или оставьте заявку — ответим на вопросы и рассчитаем стоимость.</p>
+              <div class="faq-callout-actions">
+                <button type="button" class="btn btn-steel btn-sm" data-open-modal data-service="Консультация специалиста" data-ym-goal="open_modal_faq">Оставить заявку</button>
+                <a href="tel:+79081403390" class="btn btn-outline-dark btn-sm" data-ym-goal="click_phone_faq">Позвонить</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-list reveal" id="faqAccordion">
+            <div class="faq-item is-open">
+              <button
+                type="button"
+                class="faq-question"
+                aria-expanded="true"
+                aria-controls="faq-answer-1"
+                id="faq-btn-1"
+              >
+                <span>В каких регионах работает ABC КОНСАЛТИНГ?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="faq-answer-inner">
+                  <p>
+                    Мы работаем по всей территории Российской Федерации, выстраивая удобный формат взаимодействия и сопровождения под конкретный объект и регион.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-2"
+                id="faq-btn-2"
+              >
+                <span>Помогаете ли вы с согласованием и утверждением документов?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2" hidden>
+                <div class="faq-answer-inner">
+                  <p>
+                    Да, мы сопровождаем подготовку и согласование документов в государственных органах, помогаем отрабатывать замечания и доводить задачу до результата.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-question"
+                aria-expanded="false"
+                aria-controls="faq-answer-3"
+                id="faq-btn-3"
+              >
+                <span>Как узнать стоимость и сроки под мой объект?</span>
+                <span class="faq-chevron" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3" hidden>
+                <div class="faq-answer-inner">
+                  <p>
+                    Нажмите «Оставить заявку» или позвоните по телефону <strong>+7 (908) 140-33-90</strong> — специалист уточнит вводные данные и предложит оптимальный вариант по срокам и цене.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок быстрой связи перед подвалом -->
+    <section class="section section-white quick-cta-section" id="request-form">
+      <div class="container">
+        <div class="quick-cta-box reveal">
+          <div class="quick-cta-content">
+            <span class="eyebrow-light">ABC КОНСАЛТИНГ</span>
+            <h2 class="quick-cta-title">Оставьте заявку или позвоните нам напрямую</h2>
+            <p class="quick-cta-desc">
+              Откроется удобное всплывающее окно заявки с указанием телефона и почты — мы свяжемся с вами и поможем решить задачу.
+            </p>
+          </div>
+          <div class="quick-cta-actions">
+            <div class="quick-cta-buttons">
+              <button type="button" class="btn btn-steel btn-lg" data-open-modal data-service="Расчёт стоимости и сроков" data-ym-goal="open_modal_bottom_cta">
+                Оставить заявку
+              </button>
+              <a href="tel:+79081403390" class="btn btn-glass btn-lg" data-ym-goal="click_phone_bottom_cta">
+                Позвонить
+              </a>
+            </div>
+            <div class="request-direct">
+              <a href="tel:+79081403390" data-ym-goal="click_phone_direct">+7 (908) 140-33-90</a>
+              <span>·</span>
+              <a href="mailto:inkot.abc@yandex.ru" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал (Footer) -->
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="logo logo-footer">
+            <span class="logo-mark" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M19 4L34 32H26.5L19 17.5L11.5 32H4L19 4Z" fill="#FFFFFF"/>
+                <path d="M19 17.5L24.5 28H13.5L19 17.5Z" fill="#638CA6"/>
+              </svg>
+            </span>
+            <span class="logo-text">
+              <span class="logo-title">ABC</span>
+              <span class="logo-subtitle">КОНСАЛТИНГ</span>
+            </span>
+          </a>
+          <p class="footer-about">
+            Разработка паспортов безопасности, нормативной документации и сопровождение аккредитации ПТБ по всей России с 2018 года.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Навигация</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#objects">Направления</a></li>
+            <li><a href="#stages">Этапы работы</a></li>
+            <li><a href="#faq">Вопросы</a></li>
+            <li><a href="privacy.html">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Контакты</h3>
+          <ul class="footer-contacts">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.99C20.57 21.03 20.14 21.05 19.7 21.05C10.48 21.05 3 13.57 3 4.35C3 3.91 3.02 3.48 3.06 3.05C3.12 2.49 3.57 2.05 4.13 2.05H7.13C7.62 2.05 8.04 2.41 8.11 2.9C8.22 3.68 8.43 4.44 8.72 5.16C8.86 5.51 8.76 5.91 8.48 6.17L6.93 7.72C8.32 10.42 10.58 12.68 13.28 14.07L14.83 12.52C15.09 12.24 15.49 12.14 15.84 12.28C16.56 12.57 17.32 12.78 18.1 12.89C18.59 12.96 18.95 13.38 18.95 13.87V16.92H22Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <a href="tel:+79081403390" data-ym-goal="click_phone_footer">+7 (908) 140-33-90</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <a href="mailto:inkot.abc@yandex.ru" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <span>Пн–Пт: 08:00 – 18:00</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Реквизиты и связь</h3>
+          <ul class="footer-requisites">
+            <li><strong>ABC КОНСАЛТИНГ</strong></li>
+            <li>Телефон: <a href="tel:+79081403390">+7 (908) 140-33-90</a></li>
+            <li>E-mail: <a href="mailto:inkot.abc@yandex.ru" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a></li>
+            <li>География: вся территория РФ</li>
+            <li><a href="privacy.html">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ABC КОНСАЛТИНГ. Все права защищены.</p>
+        <p class="footer-note"><a href="privacy.html">Политика конфиденциальности</a> · Информация носит справочный характер и не является публичной офертой.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Всплывающее модальное окно заявки -->
+  <div class="modal-backdrop" id="requestModal" role="dialog" aria-modal="true" aria-labelledby="requestModalTitle" hidden>
+    <div class="modal-dialog modal-dialog-form">
+      <button type="button" class="modal-close" id="requestModalClose" aria-label="Закрыть окно заявки">×</button>
+
+      <div id="requestFormView">
+        <span class="modal-badge">ABC КОНСАЛТИНГ</span>
+        <h3 class="modal-title" id="requestModalTitle">Оставьте заявку</h3>
+        <p class="modal-subtitle">
+          Укажите телефон и электронную почту — мы свяжемся с вами для уточнения деталей и расчёта.
+        </p>
+
+        <form id="contactForm" novalidate>
+          <div class="selected-service-banner" id="selectedServiceBanner" hidden>
+            <div>
+              <span class="selected-service-label">Выбранная услуга:</span>
+              <strong id="selectedServiceText"></strong>
+            </div>
+            <button type="button" class="selected-service-clear" id="clearSelectedService" aria-label="Сбросить выбранную услугу">×</button>
+            <input type="hidden" name="selectedService" id="selectedServiceInput" value="">
+          </div>
+
+          <div class="form-group">
+            <label for="clientName" class="form-label">Ваше имя</label>
+            <input
+              type="text"
+              id="clientName"
+              name="name"
+              class="form-control"
+              placeholder="Например, Алексей"
+              autocomplete="name"
+            >
+            <span class="form-error" id="nameError" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="clientPhone" class="form-label">Телефон <span class="required-mark">*</span></label>
+            <input
+              type="tel"
+              id="clientPhone"
+              name="phone"
+              class="form-control"
+              placeholder="+7 (908) 140-33-90"
+              autocomplete="tel"
+              required
+            >
+            <span class="form-error" id="phoneError" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="clientEmail" class="form-label">Электронная почта <span class="required-mark">*</span></label>
+            <input
+              type="email"
+              id="clientEmail"
+              name="email"
+              class="form-control"
+              placeholder="name@company.ru"
+              autocomplete="email"
+              required
+            >
+            <span class="form-error" id="emailError" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="objectType" class="form-label">Направление / тип объекта</label>
+            <div class="select-wrapper">
+              <select id="objectType" name="objectType" class="form-control">
+                <option value="">Выберите направление или объект</option>
+                <option value="Паспорт безопасности / АТЗ">Паспорт безопасности / АТЗ</option>
+                <option value="Аккредитация ПТБ">Аккредитация ПТБ</option>
+                <option value="Торговый или общественный объект">Торговый или общественный объект</option>
+                <option value="Организация или учреждение">Организация или учреждение</option>
+                <option value="Другой объект или задача">Другой объект или задача</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-check">
+            <input type="checkbox" id="consentCheck" name="consent" class="form-checkbox" checked>
+            <label for="consentCheck" class="form-check-label">
+              Я согласен на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a>.
+            </label>
+          </div>
+          <span class="form-error" id="consentError" aria-live="polite"></span>
+
+          <button type="submit" class="btn btn-steel btn-lg btn-block" data-ym-goal="submit_request_form">Отправить заявку</button>
+        </form>
+      </div>
+
+      <div id="requestSuccessView" class="modal-success" hidden>
+        <div class="modal-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
+            <path d="M5 12.5L9.5 17L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="modal-title">Заявка отправлена</h3>
+        <p class="modal-text">
+          Спасибо за обращение в ABC КОНСАЛТИНГ! Специалист свяжется с вами в ближайшее рабочее время.
+        </p>
+        <div class="modal-summary" id="modalSummary"></div>
+        <button type="button" class="btn btn-steel btn-block" id="modalDoneBtn">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Всплывающий виджет онлайн-чата с менеджером -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-greeting-bubble" id="chatGreeting" role="button" tabindex="0" aria-label="Открыть чат с менеджером">
+      <button type="button" class="chat-greeting-close" id="chatGreetingClose" aria-label="Скрыть приветствие">×</button>
+      <div class="chat-greeting-head">
+        <span class="chat-online-dot" aria-hidden="true"></span>
+        <strong>ABC КОНСАЛТИНГ</strong>
+      </div>
+      <p>Здравствуйте! Подсказать по услугам, срокам или расчёту стоимости? Напишите ваш вопрос — помогу разобраться.</p>
+    </div>
+
+    <section class="chat-window" id="chatWindow" aria-label="Онлайн-чат с менеджером" hidden>
+      <div class="chat-header">
+        <div class="chat-agent">
+          <div class="chat-avatar" aria-hidden="true">ABC</div>
+          <div>
+            <div class="chat-agent-name">Менеджер · ABC КОНСАЛТИНГ</div>
+            <div class="chat-agent-status"><span class="chat-online-dot"></span> Онлайн · готовы помочь</div>
+          </div>
+        </div>
+        <button type="button" class="chat-minimize" id="chatMinimizeBtn" aria-label="Свернуть чат">×</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages" aria-live="polite">
+        <div class="chat-msg chat-msg-bot">
+          <p>Здравствуйте! Помогу подобрать решение по паспортам безопасности, АТЗ или аккредитации ПТБ. Какие у вас вопросы?</p>
+          <span class="chat-msg-time">Только что</span>
+        </div>
+      </div>
+
+      <div class="chat-quick-replies" id="chatQuickReplies">
+        <button type="button" class="chat-chip" data-reply="Подсказать по стоимости">Стоимость</button>
+        <button type="button" class="chat-chip" data-reply="Какие сроки и этапы работы?">Сроки</button>
+        <button type="button" class="chat-chip" data-reply="Нужна консультация по заявке">Заявка</button>
+      </div>
+
+      <form class="chat-input-form" id="chatForm">
+        <input
+          type="text"
+          id="chatInput"
+          class="chat-input"
+          placeholder="Напишите ваш вопрос..."
+          autocomplete="off"
+          aria-label="Сообщение менеджеру"
+        >
+        <button type="submit" class="chat-send-btn" aria-label="Отправить сообщение">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </form>
+    </section>
+
+    <button type="button" class="chat-toggle-btn" id="chatToggleBtn" aria-label="Открыть чат с менеджером" aria-expanded="false" aria-controls="chatWindow" data-ym-goal="open_chat">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0035 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="chat-badge" id="chatBadge">1</span>
+    </button>
+  </div>
+</body>
+</html>
