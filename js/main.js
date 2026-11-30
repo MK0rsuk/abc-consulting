@@ -243,24 +243,60 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (!isValid) return;
 
-      sendYmGoal('lead_submitted');
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalBtnText = submitBtn ? submitBtn.textContent : 'Отправить заявку';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Отправка...';
+      }
 
       const serviceVal = selectedServiceInput.value;
       const nameVal = nameInput.value.trim();
+      const phoneVal = phoneInput.value.trim();
       const objectVal = objectTypeSelect ? objectTypeSelect.value : '';
 
-      modalSummary.innerHTML = `
-        ${serviceVal ? `<div><strong>Услуга:</strong> ${serviceVal}</div>` : ''}
-        ${nameVal ? `<div><strong>Имя:</strong> ${nameVal}</div>` : ''}
-        <div><strong>Телефон:</strong> ${phoneInput.value.trim()}</div>
-        <div><strong>E-mail:</strong> ${emailVal}</div>
-        ${objectVal ? `<div><strong>Направление / объект:</strong> ${objectVal}</div>` : ''}
-      `;
+      const payload = new FormData();
+      payload.append('service', serviceVal);
+      payload.append('name', nameVal);
+      payload.append('phone', phoneVal);
+      payload.append('email', emailVal);
+      payload.append('objectType', objectVal);
 
-      requestFormView.hidden = true;
-      requestSuccessView.hidden = false;
-      contactForm.reset();
-      setSelectedService('');
+      fetch('send.php', {
+        method: 'POST',
+        body: payload
+      })
+        .then((response) => {
+          if (!response.ok) throw new Error('Ошибка сервера');
+          return response.json();
+        })
+        .then((data) => {
+          if (!data.ok) throw new Error(data.error || 'Не удалось отправить заявку');
+
+          sendYmGoal('lead_submitted');
+
+          modalSummary.innerHTML = `
+            ${serviceVal ? `<div><strong>Услуга:</strong> ${serviceVal}</div>` : ''}
+            ${nameVal ? `<div><strong>Имя:</strong> ${nameVal}</div>` : ''}
+            <div><strong>Телефон:</strong> ${phoneVal}</div>
+            <div><strong>E-mail:</strong> ${emailVal}</div>
+            ${objectVal ? `<div><strong>Направление / объект:</strong> ${objectVal}</div>` : ''}
+          `;
+
+          requestFormView.hidden = true;
+          requestSuccessView.hidden = false;
+          contactForm.reset();
+          setSelectedService('');
+        })
+        .catch(() => {
+          consentError.textContent = 'Ошибка при отправке. Пожалуйста, позвоните нам по номеру +7 (908) 140-33-90.';
+        })
+        .finally(() => {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalBtnText;
+          }
+        });
     });
   }
 
@@ -346,11 +382,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const getBotReply = (userText) => {
     const lower = userText.toLowerCase();
+    if (lower.includes('обуч') || lower.includes('выезд') || lower.includes('инструктаж')) {
+      return 'Да, специалист может выехать непосредственно на ваш объект и провести обучение, инструктаж или тренировку персонала по гражданской обороне (ГО), действиям при ЧС и антитеррористической защищённости (АТЗ).';
+    }
+    if (lower.includes('го') || lower.includes('чс')) {
+      return 'Разрабатываем полный пакет документов по ГО и ЧС под ключ (по 28-ФЗ и 68-ФЗ): планы ГО и действий при ЧС, приказы, положения, журналы и паспорта ПОО с согласованием в МЧС и органах власти.';
+    }
     if (lower.includes('стоим') || lower.includes('цен')) {
-      return 'Стоимость зависит от типа объекта, объёма документов и задач по согласованию. Позвоните по номеру +7 (908) 140-33-90 или оставьте заявку — рассчитаем индивидуально.';
+      return 'Стоимость зависит от типа объекта, категории организации, объёма документов и задач по согласованию. Позвоните по номеру +7 (908) 140-33-90 или оставьте заявку — рассчитаем индивидуально.';
     }
     if (lower.includes('срок') || lower.includes('этап')) {
-      return 'Мы работаем по всей России с 2018 года и сопровождаем процесс от анализа и подготовки документов до согласования. Точные сроки подскажем под ваш объект.';
+      return 'Мы работаем по всей России с 2018 года и сопровождаем процесс от запроса исходных данных и подготовки документов до согласования в ведомствах. Точные сроки подскажем под ваш объект.';
     }
     return 'Принято! Вы можете оставить заявку во всплывающем окне или написать нам на inkot.abc@yandex.ru / позвонить по телефону +7 (908) 140-33-90.';
   };
