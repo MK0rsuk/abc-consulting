@@ -1,437 +1,435 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const sendYmGoal = (goalName) => {
-    if (!goalName) return;
-    if (window.YM_COUNTER_ID && typeof window.ym === 'function') {
-      window.ym(window.YM_COUNTER_ID, 'reachGoal', goalName);
-    }
-  };
-
-  document.querySelectorAll('[data-ym-goal]').forEach((el) => {
-    el.addEventListener('click', () => {
-      sendYmGoal(el.dataset.ymGoal);
-    });
-  });
-
-  // 1. Шапка при скролле и полноэкранное стильное меню
-  const siteHeader = document.getElementById('siteHeader');
-  const burgerBtn = document.getElementById('burgerBtn');
-  const mobileMenu = document.getElementById('mobileMenu');
-  const mobileMenuClose = document.getElementById('mobileMenuClose');
-  const megaPrimaryLinks = document.querySelectorAll('.mega-primary-link[data-menu-panel]');
-  const megaSubpanels = document.querySelectorAll('.mega-subpanel');
-
-  const activateMegaPanel = (panelId) => {
-    if (!panelId) return;
-    megaPrimaryLinks.forEach((item) => {
-      item.classList.toggle('is-active', item.dataset.menuPanel === panelId);
-    });
-    megaSubpanels.forEach((panel) => {
-      panel.classList.toggle('is-active', panel.id === panelId);
-    });
-  };
-
-  megaPrimaryLinks.forEach((link) => {
-    link.addEventListener('mouseenter', () => {
-      activateMegaPanel(link.dataset.menuPanel);
-    });
-    link.addEventListener('focus', () => {
-      activateMegaPanel(link.dataset.menuPanel);
-    });
-  });
-
-  const toggleMobileMenu = (forceState) => {
-    if (!mobileMenu || !burgerBtn) return;
-    const isOpen = typeof forceState === 'boolean'
-      ? forceState
-      : !mobileMenu.classList.contains('is-open');
-
-    mobileMenu.classList.toggle('is-open', isOpen);
-    mobileMenu.setAttribute('aria-hidden', String(!isOpen));
-    burgerBtn.setAttribute('aria-expanded', String(isOpen));
-    document.body.classList.toggle('no-scroll', isOpen);
-  };
-
-  window.addEventListener('scroll', () => {
-    if (siteHeader) {
-      siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
-    }
-  }, { passive: true });
-
-  if (burgerBtn && mobileMenu) {
-    burgerBtn.addEventListener('click', () => toggleMobileMenu());
-    if (mobileMenuClose) {
-      mobileMenuClose.addEventListener('click', () => toggleMobileMenu(false));
-    }
-    mobileMenu.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => toggleMobileMenu(false));
-    });
+document.addEventListener("DOMContentLoaded", () => {
+  // Текущий год в подвале
+  const yearEl = document.getElementById("currentYear");
+  if (yearEl) {
+    yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // 2. Плавное появление элементов при прокрутке
-  const revealItems = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
-
-    revealItems.forEach((el) => observer.observe(el));
-  } else {
-    revealItems.forEach((el) => el.classList.add('is-visible'));
-  }
-
-  // 3. Аккордеон FAQ
-  const faqQuestions = document.querySelectorAll('.faq-question');
-  faqQuestions.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const item = btn.closest('.faq-item');
-      const answer = document.getElementById(btn.getAttribute('aria-controls'));
-      const isExpanded = btn.getAttribute('aria-expanded') === 'true';
-
-      btn.setAttribute('aria-expanded', String(!isExpanded));
-      item.classList.toggle('is-open', !isExpanded);
-      if (answer) {
-        answer.hidden = isExpanded;
-      }
-    });
-  });
-
-  // 4. Всплывающее модальное окно заявки
-  const requestModal = document.getElementById('requestModal');
-  const requestModalClose = document.getElementById('requestModalClose');
-  const modalDoneBtn = document.getElementById('modalDoneBtn');
-  const requestFormView = document.getElementById('requestFormView');
-  const requestSuccessView = document.getElementById('requestSuccessView');
-  const contactForm = document.getElementById('contactForm');
-  const selectedServiceBanner = document.getElementById('selectedServiceBanner');
-  const selectedServiceText = document.getElementById('selectedServiceText');
-  const selectedServiceInput = document.getElementById('selectedServiceInput');
-  const clearSelectedService = document.getElementById('clearSelectedService');
-  const objectTypeSelect = document.getElementById('objectType');
-  const modalSummary = document.getElementById('modalSummary');
-
-  const setSelectedService = (serviceName) => {
-    if (!selectedServiceInput || !selectedServiceText || !selectedServiceBanner) return;
-    if (serviceName) {
-      selectedServiceInput.value = serviceName;
-      selectedServiceText.textContent = serviceName;
-      selectedServiceBanner.hidden = false;
+  // Липкая шапка при прокрутке
+  const siteHeader = document.getElementById("siteHeader");
+  const updateHeaderState = () => {
+    if (!siteHeader) return;
+    if (window.scrollY > 24) {
+      siteHeader.classList.add("is-scrolled");
     } else {
-      selectedServiceInput.value = '';
-      selectedServiceText.textContent = '';
-      selectedServiceBanner.hidden = true;
+      siteHeader.classList.remove("is-scrolled");
     }
   };
+  updateHeaderState();
+  window.addEventListener("scroll", updateHeaderState, { passive: true });
 
-  const openRequestModal = ({ service = '', objectType = '' } = {}) => {
-    if (mobileMenu && mobileMenu.classList.contains('is-open')) {
-      toggleMobileMenu(false);
-    }
+  // Полноэкранное меню
+  const burgerBtn = document.getElementById("burgerBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const menuCloseBtn = document.getElementById("menuCloseBtn");
 
-    requestFormView.hidden = false;
-    requestSuccessView.hidden = true;
-    setSelectedService(service);
+  const openMenu = () => {
+    if (!mobileMenu || !burgerBtn) return;
+    mobileMenu.classList.add("is-open");
+    mobileMenu.setAttribute("aria-hidden", "false");
+    burgerBtn.classList.add("is-active");
+    burgerBtn.setAttribute("aria-expanded", "true");
+    document.body.classList.add("menu-open");
+  };
 
-    if (objectType && objectTypeSelect) {
-      const optionExists = Array.from(objectTypeSelect.options).some((opt) => opt.value === objectType);
-      if (optionExists) {
-        objectTypeSelect.value = objectType;
+  const closeMenu = () => {
+    if (!mobileMenu || !burgerBtn) return;
+    mobileMenu.classList.remove("is-open");
+    mobileMenu.setAttribute("aria-hidden", "true");
+    burgerBtn.classList.remove("is-active");
+    burgerBtn.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("menu-open");
+  };
+
+  if (burgerBtn) {
+    burgerBtn.addEventListener("click", () => {
+      if (mobileMenu && mobileMenu.classList.contains("is-open")) {
+        closeMenu();
+      } else {
+        openMenu();
       }
-    }
-
-    requestModal.hidden = false;
-    requestAnimationFrame(() => {
-      requestModal.classList.add('is-open');
     });
-    document.body.classList.add('no-scroll');
+  }
 
-    const phoneInput = document.getElementById('clientPhone');
-    if (phoneInput) {
-      setTimeout(() => phoneInput.focus(), 120);
-    }
+  if (menuCloseBtn) {
+    menuCloseBtn.addEventListener("click", closeMenu);
+  }
+
+  // Переключение вкладок в полноэкранном меню
+  const megaTriggers = document.querySelectorAll("[data-mega-target]");
+  const megaPanels = document.querySelectorAll("[data-mega-panel]");
+
+  const activateMegaTab = (targetKey) => {
+    megaTriggers.forEach((link) => {
+      link.classList.toggle("is-active", link.dataset.megaTarget === targetKey);
+    });
+    megaPanels.forEach((panel) => {
+      panel.classList.toggle("is-active", panel.dataset.megaPanel === targetKey);
+    });
   };
 
-  const closeRequestModal = () => {
-    if (!requestModal) return;
-    requestModal.classList.remove('is-open');
-    setTimeout(() => {
-      requestModal.hidden = true;
-      if (!mobileMenu || !mobileMenu.classList.contains('is-open')) {
-        document.body.classList.remove('no-scroll');
+  megaTriggers.forEach((trigger) => {
+    trigger.addEventListener("mouseenter", () => {
+      if (trigger.dataset.megaTarget) {
+        activateMegaTab(trigger.dataset.megaTarget);
       }
-    }, 220);
-  };
-
-  document.querySelectorAll('[data-open-modal]').forEach((trigger) => {
-    trigger.addEventListener('click', (e) => {
-      if (trigger.tagName === 'A' && trigger.getAttribute('href')?.startsWith('mailto:')) {
-        e.preventDefault();
+    });
+    trigger.addEventListener("focus", () => {
+      if (trigger.dataset.megaTarget) {
+        activateMegaTab(trigger.dataset.megaTarget);
       }
-      openRequestModal({
-        service: trigger.dataset.service || '',
-        objectType: trigger.dataset.object || '',
-      });
     });
   });
 
-  if (clearSelectedService) {
-    clearSelectedService.addEventListener('click', () => setSelectedService(''));
+  // Закрытие меню при клике по ссылкам навигации внутри него
+  if (mobileMenu) {
+    mobileMenu.querySelectorAll("a[href^='#']").forEach((link) => {
+      link.addEventListener("click", () => {
+        closeMenu();
+      });
+    });
   }
 
-  if (requestModalClose) {
-    requestModalClose.addEventListener('click', closeRequestModal);
+  // Модальное окно заявки
+  const orderModal = document.getElementById("orderModal");
+  const modalCloseBtn = document.getElementById("modalCloseBtn");
+  const modalTitle = document.getElementById("modalTitle");
+  const leadSourceInput = document.getElementById("leadSource");
+  const clientServiceSelect = document.getElementById("clientService");
+  const leadForm = document.getElementById("leadForm");
+  const formStatus = document.getElementById("formStatus");
+
+  const selectMatchingService = (sourceText) => {
+    if (!clientServiceSelect || !sourceText) return;
+    const lower = sourceText.toLowerCase();
+
+    if (lower.includes("обучен")) {
+      clientServiceSelect.value = "Выездное обучение персонала на объекте";
+    } else if (lower.includes("го") || lower.includes("чс") || lower.includes("мчс")) {
+      clientServiceSelect.value = "Разработка документации по ГО и ЧС";
+    } else if (lower.includes("категор") || lower.includes("обследован")) {
+      clientServiceSelect.value = "Категорирование и обследование";
+    } else if (lower.includes("согласован")) {
+      clientServiceSelect.value = "Сопровождение согласования в госорганах";
+    } else if (lower.includes("паспорт") || lower.includes("атз")) {
+      clientServiceSelect.value = "Паспорт безопасности объекта";
+    }
+  };
+
+  const openModal = (sourceLabel = "Заявка с сайта") => {
+    if (!orderModal) return;
+    closeMenu();
+
+    if (leadSourceInput) {
+      leadSourceInput.value = sourceLabel;
+    }
+    if (modalTitle) {
+      modalTitle.textContent =
+        sourceLabel.includes("обучен") || sourceLabel.includes("Обучен")
+          ? "Заказать выездное обучение"
+          : "Заказать расчёт стоимости";
+    }
+    if (formStatus) {
+      formStatus.textContent = "";
+      formStatus.className = "form-status";
+    }
+
+    selectMatchingService(sourceLabel);
+
+    orderModal.classList.add("is-open");
+    orderModal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("modal-open");
+
+    const nameInput = document.getElementById("clientName");
+    if (nameInput) {
+      setTimeout(() => nameInput.focus(), 60);
+    }
+  };
+
+  const closeModal = () => {
+    if (!orderModal) return;
+    orderModal.classList.remove("is-open");
+    orderModal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("modal-open");
+  };
+
+  // Делегирование кликов для всех кнопок открытия модального окна (работает для любых кнопок на странице)
+  document.addEventListener("click", (event) => {
+    const openTrigger = event.target.closest("[data-open-modal]");
+    if (openTrigger) {
+      event.preventDefault();
+      const source = openTrigger.getAttribute("data-open-modal") || openTrigger.textContent.trim();
+      openModal(source);
+      return;
+    }
+
+    const presetTrigger = event.target.closest("[data-service-preset]");
+    if (presetTrigger) {
+      const preset = presetTrigger.getAttribute("data-service-preset");
+      if (clientServiceSelect && preset) {
+        clientServiceSelect.value = preset;
+      }
+    }
+  });
+
+  if (modalCloseBtn) {
+    modalCloseBtn.addEventListener("click", closeModal);
   }
 
-  if (modalDoneBtn) {
-    modalDoneBtn.addEventListener('click', closeRequestModal);
-  }
-
-  if (requestModal) {
-    requestModal.addEventListener('click', (e) => {
-      if (e.target === requestModal) {
-        closeRequestModal();
+  if (orderModal) {
+    orderModal.addEventListener("click", (event) => {
+      if (event.target === orderModal) {
+        closeModal();
       }
     });
   }
 
-  // Валидация и отправка формы в модальном окне
-  if (contactForm) {
-    const nameInput = document.getElementById('clientName');
-    const phoneInput = document.getElementById('clientPhone');
-    const emailInput = document.getElementById('clientEmail');
-    const consentCheck = document.getElementById('consentCheck');
-    const phoneError = document.getElementById('phoneError');
-    const emailError = document.getElementById('emailError');
-    const consentError = document.getElementById('consentError');
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      if (orderModal && orderModal.classList.contains("is-open")) {
+        closeModal();
+      }
+      if (mobileMenu && mobileMenu.classList.contains("is-open")) {
+        closeMenu();
+      }
+    }
+  });
 
-    const clearErrors = () => {
-      [phoneInput, emailInput].forEach((el) => el && el.classList.remove('is-invalid'));
-      [phoneError, emailError, consentError].forEach((el) => {
-        if (el) el.textContent = '';
-      });
-    };
+  // Маска телефона
+  const phoneInput = document.getElementById("clientPhone");
+  if (phoneInput) {
+    phoneInput.addEventListener("input", () => {
+      let digits = phoneInput.value.replace(/\D/g, "");
+      if (!digits) {
+        phoneInput.value = "";
+        return;
+      }
+      if (digits[0] === "8") {
+        digits = "7" + digits.slice(1);
+      } else if (digits[0] !== "7") {
+        digits = "7" + digits;
+      }
+      digits = digits.slice(0, 11);
 
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      clearErrors();
+      let formatted = "+7";
+      if (digits.length > 1) formatted += " (" + digits.slice(1, 4);
+      if (digits.length >= 4) formatted += ")";
+      if (digits.length > 4) formatted += " " + digits.slice(4, 7);
+      if (digits.length > 7) formatted += "-" + digits.slice(7, 9);
+      if (digits.length > 9) formatted += "-" + digits.slice(9, 11);
+
+      phoneInput.value = formatted;
+    });
+  }
+
+  // Валидация и отправка формы
+  if (leadForm) {
+    leadForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      const nameInput = document.getElementById("clientName");
+      const agreeInput = document.getElementById("privacyAgree");
+      const nameError = document.getElementById("nameError");
+      const phoneError = document.getElementById("phoneError");
+      const agreeError = document.getElementById("agreeError");
+      const submitBtn = document.getElementById("submitLeadBtn");
+
+      if (nameError) nameError.textContent = "";
+      if (phoneError) phoneError.textContent = "";
+      if (agreeError) agreeError.textContent = "";
+      if (formStatus) {
+        formStatus.textContent = "";
+        formStatus.className = "form-status";
+      }
 
       let isValid = true;
-      const phoneDigits = phoneInput.value.replace(/\D/g, '');
-      const emailVal = emailInput.value.trim();
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      const nameVal = nameInput ? nameInput.value.trim() : "";
+      const phoneDigits = phoneInput ? phoneInput.value.replace(/\D/g, "") : "";
 
-      if (phoneDigits.length < 10) {
-        phoneInput.classList.add('is-invalid');
-        phoneError.textContent = 'Введите корректный номер телефона';
+      if (nameVal.length < 2) {
+        if (nameError) nameError.textContent = "Укажите ваше имя";
         isValid = false;
       }
 
-      if (!emailPattern.test(emailVal)) {
-        emailInput.classList.add('is-invalid');
-        emailError.textContent = 'Введите корректный адрес электронной почты';
+      if (phoneDigits.length < 11) {
+        if (phoneError) phoneError.textContent = "Введите корректный номер телефона";
         isValid = false;
       }
 
-      if (!consentCheck.checked) {
-        consentError.textContent = 'Необходимо согласие с Политикой конфиденциальности';
+      if (agreeInput && !agreeInput.checked) {
+        if (agreeError) agreeError.textContent = "Необходимо согласие на обработку данных";
         isValid = false;
       }
 
       if (!isValid) return;
 
-      const submitBtn = contactForm.querySelector('button[type="submit"]');
-      const originalBtnText = submitBtn ? submitBtn.textContent : 'Отправить заявку';
+      const originalBtnText = submitBtn ? submitBtn.textContent : "Отправить заявку";
       if (submitBtn) {
         submitBtn.disabled = true;
-        submitBtn.textContent = 'Отправка...';
+        submitBtn.textContent = "Отправляем...";
       }
 
-      const serviceVal = selectedServiceInput.value;
-      const nameVal = nameInput.value.trim();
-      const phoneVal = phoneInput.value.trim();
-      const objectVal = objectTypeSelect ? objectTypeSelect.value : '';
+      const payload = {
+        name: nameVal,
+        phone: phoneInput ? phoneInput.value.trim() : "",
+        service: clientServiceSelect ? clientServiceSelect.value : "",
+        source: leadSourceInput ? leadSourceInput.value : "Сайт СБ"
+      };
 
-      const payload = new FormData();
-      payload.append('service', serviceVal);
-      payload.append('name', nameVal);
-      payload.append('phone', phoneVal);
-      payload.append('email', emailVal);
-      payload.append('objectType', objectVal);
+      // Определяем, запущен ли сайт на статическом хостинге (GitHub Pages / локально)
+      const isStaticPreview =
+        window.location.hostname.endsWith("github.io") ||
+        window.location.hostname === "localhost" ||
+        window.location.hostname === "127.0.0.1" ||
+        window.location.protocol === "file:";
 
-      fetch('send.php', {
-        method: 'POST',
-        body: payload
-      })
-        .then((response) => {
-          if (!response.ok) throw new Error('Ошибка сервера');
-          return response.json();
-        })
-        .then((data) => {
-          if (!data.ok) throw new Error(data.error || 'Не удалось отправить заявку');
-
-          sendYmGoal('lead_submitted');
-
-          modalSummary.innerHTML = `
-            ${serviceVal ? `<div><strong>Услуга:</strong> ${serviceVal}</div>` : ''}
-            ${nameVal ? `<div><strong>Имя:</strong> ${nameVal}</div>` : ''}
-            <div><strong>Телефон:</strong> ${phoneVal}</div>
-            <div><strong>E-mail:</strong> ${emailVal}</div>
-            ${objectVal ? `<div><strong>Направление / объект:</strong> ${objectVal}</div>` : ''}
-          `;
-
-          requestFormView.hidden = true;
-          requestSuccessView.hidden = false;
-          contactForm.reset();
-          setSelectedService('');
-        })
-        .catch(() => {
-          consentError.textContent = 'Ошибка при отправке. Пожалуйста, позвоните нам по номеру +7 (908) 140-33-90.';
-        })
-        .finally(() => {
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.textContent = originalBtnText;
+      try {
+        if (isStaticPreview) {
+          await new Promise((resolve) => setTimeout(resolve, 450));
+          if (formStatus) {
+            formStatus.textContent =
+              "Заявка принята! Специалист свяжется с вами в ближайшее время.";
+            formStatus.classList.add("is-success");
           }
-        });
+          leadForm.reset();
+          if (agreeInput) agreeInput.checked = true;
+        } else {
+          const response = await fetch("send.php", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok || result.success === false) {
+            throw new Error(result.message || "Ошибка отправки");
+          }
+
+          if (formStatus) {
+            formStatus.textContent =
+              "Спасибо! Ваша заявка отправлена, мы свяжемся с вами в ближайшее время.";
+            formStatus.classList.add("is-success");
+          }
+          leadForm.reset();
+          if (agreeInput) agreeInput.checked = true;
+        }
+      } catch (err) {
+        if (formStatus) {
+          formStatus.textContent =
+            "Не удалось отправить форму автоматически. Позвоните нам: +7 (908) 140-33-90";
+          formStatus.classList.add("is-error");
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalBtnText;
+        }
+      }
     });
   }
 
-  // 5. Всплывающий чат с менеджером
-  const chatWindow = document.getElementById('chatWindow');
-  const chatToggleBtn = document.getElementById('chatToggleBtn');
-  const chatMinimizeBtn = document.getElementById('chatMinimizeBtn');
-  const chatGreeting = document.getElementById('chatGreeting');
-  const chatGreetingClose = document.getElementById('chatGreetingClose');
-  const chatMessages = document.getElementById('chatMessages');
-  const chatForm = document.getElementById('chatForm');
-  const chatInput = document.getElementById('chatInput');
-  const chatBadge = document.getElementById('chatBadge');
-  const chatQuickReplies = document.getElementById('chatQuickReplies');
+  // Аккордеон FAQ
+  const faqItems = document.querySelectorAll(".faq-item");
+  faqItems.forEach((item) => {
+    const questionBtn = item.querySelector(".faq-question");
+    if (!questionBtn) return;
 
-  const getCurrentTime = () => {
-    const now = new Date();
-    return now.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
-  };
+    questionBtn.addEventListener("click", () => {
+      const isOpen = item.classList.contains("is-open");
+      faqItems.forEach((other) => {
+        other.classList.remove("is-open");
+        const btn = other.querySelector(".faq-question");
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      });
 
-  const openChat = () => {
-    if (!chatWindow || !chatToggleBtn) return;
-    if (chatGreeting) chatGreeting.hidden = true;
-    chatWindow.hidden = false;
-    chatToggleBtn.setAttribute('aria-expanded', 'true');
-    if (chatBadge) chatBadge.classList.add('is-hidden');
-    sendYmGoal('chat_opened');
-    setTimeout(() => chatInput && chatInput.focus(), 100);
-  };
+      if (!isOpen) {
+        item.classList.add("is-open");
+        questionBtn.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
 
-  const closeChat = () => {
-    if (!chatWindow || !chatToggleBtn) return;
-    chatWindow.hidden = true;
-    chatToggleBtn.setAttribute('aria-expanded', 'false');
-  };
+  // Виджет онлайн-чата
+  const chatLauncher = document.getElementById("chatLauncher");
+  const chatWindow = document.getElementById("chatWindow");
+  const closeChatBtn = document.getElementById("closeChatBtn");
+  const chatPrompt = document.getElementById("chatPrompt");
+  const closePromptBtn = document.getElementById("closePromptBtn");
+  const chatBadge = document.getElementById("chatBadge");
+  const chatMessages = document.getElementById("chatMessages");
+  const chatForm = document.getElementById("chatForm");
+  const chatInput = document.getElementById("chatInput");
 
-  setTimeout(() => {
-    if (chatGreeting && chatWindow && chatWindow.hidden && !sessionStorage.getItem('chatGreetingDismissed')) {
-      chatGreeting.hidden = false;
+  const toggleChat = (forceOpen) => {
+    if (!chatWindow || !chatLauncher) return;
+    const shouldOpen =
+      typeof forceOpen === "boolean"
+        ? forceOpen
+        : !chatWindow.classList.contains("is-open");
+
+    chatWindow.classList.toggle("is-open", shouldOpen);
+    chatWindow.setAttribute("aria-hidden", String(!shouldOpen));
+    chatLauncher.setAttribute("aria-expanded", String(shouldOpen));
+
+    if (shouldOpen) {
+      if (chatPrompt) chatPrompt.classList.add("is-hidden");
+      if (chatBadge) chatBadge.classList.add("is-hidden");
+      if (chatInput) chatInput.focus();
     }
-  }, 3500);
+  };
 
-  if (chatToggleBtn) {
-    chatToggleBtn.addEventListener('click', () => {
-      if (chatWindow.hidden) {
-        openChat();
-      } else {
-        closeChat();
-      }
+  if (chatLauncher) {
+    chatLauncher.addEventListener("click", () => toggleChat());
+  }
+  if (closeChatBtn) {
+    closeChatBtn.addEventListener("click", () => toggleChat(false));
+  }
+  if (closePromptBtn && chatPrompt) {
+    closePromptBtn.addEventListener("click", () => {
+      chatPrompt.classList.add("is-hidden");
     });
   }
 
-  if (chatMinimizeBtn) {
-    chatMinimizeBtn.addEventListener('click', closeChat);
-  }
+  const getBotReply = (text) => {
+    const q = text.toLowerCase();
+    if (q.includes("обуч") || q.includes("выезд") || q.includes("инструктаж")) {
+      return "Мы выезжаем на объект и проводим очное обучение персонала по ГО, ЧС и антитеррористической защищённости с отработкой действий на месте. Оставьте номер телефона — согласуем удобную дату.";
+    }
+    if (q.includes("го") || q.includes("чс") || q.includes("мчс") || q.includes("план")) {
+      return "Разрабатываем полный пакет документов по ГО и ЧС: планы ГО и действий при ЧС, приказы, положения, программы инструктажей и паспорта ПОО с согласованием в МЧС. Напишите тип объекта для точного расчёта.";
+    }
+    if (q.includes("цен") || q.includes("стоим") || q.includes("сколько") || q.includes("паспорт")) {
+      return "Стоимость разработки паспорта безопасности зависит от площади и назначения объекта (категории АТЗ). Оставьте контакт в форме «Заказать расчёт» или позвоните: +7 (908) 140-33-90.";
+    }
+    return "Спасибо за обращение! Подскажите тип вашего объекта и город — специалист подготовит перечень обязательных документов и расчёт стоимости. Либо позвоните нам: +7 (908) 140-33-90.";
+  };
 
-  if (chatGreetingClose) {
-    chatGreetingClose.addEventListener('click', (e) => {
-      e.stopPropagation();
-      chatGreeting.hidden = true;
-      sessionStorage.setItem('chatGreetingDismissed', '1');
-    });
-  }
-
-  if (chatGreeting) {
-    chatGreeting.addEventListener('click', openChat);
-    chatGreeting.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        openChat();
-      }
-    });
-  }
-
-  const appendMessage = (text, sender = 'bot') => {
+  const appendChatMessage = (text, sender = "user") => {
     if (!chatMessages) return;
-    const msgEl = document.createElement('div');
-    msgEl.className = `chat-msg chat-msg-${sender}`;
-    msgEl.innerHTML = `<p>${text}</p><span class="chat-msg-time">${getCurrentTime()}</span>`;
-    chatMessages.appendChild(msgEl);
+    const msg = document.createElement("div");
+    msg.className = `chat-msg ${sender === "user" ? "chat-msg-user" : "chat-msg-bot"}`;
+    msg.textContent = text;
+    chatMessages.appendChild(msg);
     chatMessages.scrollTop = chatMessages.scrollHeight;
   };
 
-  const getBotReply = (userText) => {
-    const lower = userText.toLowerCase();
-    if (lower.includes('обуч') || lower.includes('выезд') || lower.includes('инструктаж')) {
-      return 'Да, специалист может выехать непосредственно на ваш объект и провести обучение, инструктаж или тренировку персонала по гражданской обороне (ГО), действиям при ЧС и антитеррористической защищённости (АТЗ).';
-    }
-    if (lower.includes('го') || lower.includes('чс')) {
-      return 'Разрабатываем полный пакет документов по ГО и ЧС под ключ (по 28-ФЗ и 68-ФЗ): планы ГО и действий при ЧС, приказы, положения, журналы и паспорта ПОО с согласованием в МЧС и органах власти.';
-    }
-    if (lower.includes('стоим') || lower.includes('цен')) {
-      return 'Стоимость зависит от типа объекта, категории организации, объёма документов и задач по согласованию. Позвоните по номеру +7 (908) 140-33-90 или оставьте заявку — рассчитаем индивидуально.';
-    }
-    if (lower.includes('срок') || lower.includes('этап')) {
-      return 'Мы работаем по всей России с 2018 года и сопровождаем процесс от запроса исходных данных и подготовки документов до согласования в ведомствах. Точные сроки подскажем под ваш объект.';
-    }
-    return 'Принято! Вы можете оставить заявку во всплывающем окне или написать нам на inkot.abc@yandex.ru / позвонить по телефону +7 (908) 140-33-90.';
-  };
-
-  const handleUserMessage = (text) => {
-    const cleanText = text.trim();
-    if (!cleanText || !chatInput) return;
-
-    appendMessage(cleanText, 'user');
-    chatInput.value = '';
-    sendYmGoal('chat_message_sent');
-
-    setTimeout(() => {
-      appendMessage(getBotReply(cleanText), 'bot');
-    }, 550);
-  };
-
-  if (chatQuickReplies) {
-    chatQuickReplies.addEventListener('click', (e) => {
-      const chip = e.target.closest('.chat-chip');
-      if (chip && chip.dataset.reply) {
-        handleUserMessage(chip.dataset.reply);
-      }
+  document.querySelectorAll("[data-chat-topic]").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const topic = chip.getAttribute("data-chat-topic") || chip.textContent.trim();
+      appendChatMessage(topic, "user");
+      setTimeout(() => appendChatMessage(getBotReply(topic), "bot"), 350);
     });
-  }
-
-  if (chatForm) {
-    chatForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      handleUserMessage(chatInput.value);
-    });
-  }
-
-  // Закрытие по Esc
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      if (requestModal && !requestModal.hidden) closeRequestModal();
-      if (chatWindow && !chatWindow.hidden) closeChat();
-      if (mobileMenu && mobileMenu.classList.contains('is-open')) toggleMobileMenu(false);
-    }
   });
+
+  if (chatForm && chatInput) {
+    chatForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const text = chatInput.value.trim();
+      if (!text) return;
+
+      appendChatMessage(text, "user");
+      chatInput.value = "";
+      setTimeout(() => appendChatMessage(getBotReply(text), "bot"), 400);
+    });
+  }
 });
