@@ -4,9 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — профессиональная разработка паспортов безопасности, антитеррористическая защищённость, разработка документации по ГО и ЧС и нормативная документация под ключ с согласованием в госорганах.">
-  <!-- При необходимости вставьте сюда мета-тег подтверждения прав из Яндекс.Вебмастера:
-  <meta name="yandex-verification" content="ВАШ_КОД_ПОДТВЕРЖДЕНИЯ">
-  -->
   <title>СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — Паспорта безопасности и документация по ГО и ЧС</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,9 +11,8 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 
-  <!-- Яндекс.Метрика: замените ВАШ_НОМЕР_СЧЕТЧИКА на реальный ID счётчика из кабинета Яндекса -->
   <script type="text/javascript">
-    window.YM_COUNTER_ID = 0; // Укажите ваш числовой ID счётчика Яндекс.Метрики, например: 98765432
+    window.YM_COUNTER_ID = 0;
     if (window.YM_COUNTER_ID) {
       (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
       m[i].l=1*new Date();
@@ -34,7 +30,7 @@
   </script>
 </head>
 <body id="top">
-  <!-- Шапка сайта (прозрачная поверх фона Hero) -->
+  <!-- Шапка сайта -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="logo" aria-label="СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — На главную">
@@ -74,7 +70,6 @@
             <span class="header-phone-hours">Пн–Пт · 08:00–18:00</span>
           </span>
         </a>
-        <button type="button" class="btn btn-steel btn-sm" data-open-modal data-service="Расчёт стоимости" data-ym-goal="open_modal_header">Заказать расчёт</button>
         <button
           type="button"
           class="burger-btn"
@@ -94,7 +89,7 @@
     </div>
   </header>
 
-  <!-- Полноэкранное стильное двухколоночное меню -->
+  <!-- Полноэкранное меню -->
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Меню сайта">
     <div class="mobile-menu-topbar">
       <div class="container mobile-menu-topbar-inner">
@@ -122,7 +117,6 @@
 
     <div class="container mobile-menu-inner">
       <div class="mega-menu-layout">
-        <!-- Левая колонка: крупные разделы + дополнительные пункты -->
         <nav class="mega-menu-primary" aria-label="Основные разделы">
           <ul class="mega-primary-list">
             <li>
@@ -148,7 +142,6 @@
           </ul>
         </nav>
 
-        <!-- Центральная колонка: подпункты выбранного раздела -->
         <div class="mega-menu-subcolumns">
           <div class="mega-subpanel is-active" id="panel-services">
             <span class="mega-panel-caption">Услуги и документация</span>
@@ -183,7 +176,6 @@
           </div>
         </div>
 
-        <!-- Правая карточка с кнопками «Заказать расчёт» и «Позвонить» -->
         <aside class="mega-menu-card" aria-label="Быстрая связь и расчёт">
           <span class="mega-card-eyebrow">Работаем по всей РФ · с 2018 года</span>
           <h3 class="mega-card-title">Нужен расчёт или консультация?</h3>
@@ -192,8 +184,11 @@
             <button type="button" class="btn btn-steel btn-block" data-open-modal data-service="Расчёт стоимости" data-ym-goal="open_modal_mobile">
               Заказать расчёт
             </button>
-            <a href="tel:+79081403390" class="btn btn-outline-dark btn-block" data-ym-goal="click_phone_mobile">
-              Позвонить: +7 (908) 140-33-90
+            <a href="tel:+79081403390" class="btn btn-outline-dark btn-block mega-phone-btn" data-ym-goal="click_phone_mobile">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.99C20.57 21.03 20.14 21.05 19.7 21.05C10.48 21.05 3 13.57 3 4.35C3 3.91 3.02 3.48 3.06 3.05C3.12 2.49 3.57 2.05 4.13 2.05H7.13C7.62 2.05 8.04 2.41 8.11 2.9C8.22 3.68 8.43 4.44 8.72 5.16C8.86 5.51 8.76 5.91 8.48 6.17L6.93 7.72C8.32 10.42 10.58 12.68 13.28 14.07L14.83 12.52C15.09 12.24 15.49 12.14 15.84 12.28C16.56 12.57 17.32 12.78 18.1 12.89C18.59 12.96 18.95 13.38 18.95 13.87V16.92H22Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>+7 (908) 140-33-90</span>
             </a>
           </div>
         </aside>
@@ -202,7 +197,7 @@
   </div>
 
   <main>
-    <!-- Первый экран (Hero) с панорамным фоном делового центра и плавной аркой -->
+    <!-- Первый экран (Hero) -->
     <section class="hero">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-overlay" aria-hidden="true"></div>
@@ -227,7 +222,6 @@
         </div>
       </div>
 
-      <!-- Плавная светлая арка-переход -->
       <div class="hero-arch" aria-hidden="true">
         <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
           <path d="M0,110 C420,10 1020,10 1440,110 L1440,110 L0,110 Z" fill="#F2F4F7"/>
@@ -239,7 +233,6 @@
     <section class="overlap-cards-section" id="services">
       <div class="container">
         <div class="overlap-grid">
-          <!-- Карточка 1 -->
           <article class="executive-card reveal">
             <div class="executive-icon" aria-hidden="true">
               <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
@@ -258,7 +251,6 @@
             </button>
           </article>
 
-          <!-- Карточка 2 -->
           <article class="executive-card reveal">
             <div class="executive-icon" aria-hidden="true">
               <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
@@ -276,7 +268,6 @@
             </button>
           </article>
 
-          <!-- Карточка 3 -->
           <article class="executive-card reveal">
             <div class="executive-icon" aria-hidden="true">
               <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
@@ -372,7 +363,6 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Карточка направления 1 -->
           <article class="project-card reveal">
             <div class="project-card-media">
               <img
@@ -393,7 +383,6 @@
             </div>
           </article>
 
-          <!-- Карточка направления 2 -->
           <article class="project-card reveal">
             <div class="project-card-media">
               <img
@@ -414,7 +403,6 @@
             </div>
           </article>
 
-          <!-- Карточка направления 3 -->
           <article class="project-card reveal">
             <div class="project-card-media">
               <img
