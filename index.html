@@ -1,87 +1,92 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — профессиональная разработка паспортов безопасности, антитеррористическая защищённость, разработка документации по ГО и ЧС и нормативная документация под ключ с согласованием в госорганах.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — Паспорта безопасности и документация по ГО и ЧС</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
+  <meta
+    name="description"
+    content="Разработка паспортов безопасности (АТЗ), документации по ГО и ЧС, категорирование объектов, выездное обучение персонала и сопровождение согласования в госорганах по всей РФ."
+  />
 
-  <script type="text/javascript">
-    window.YM_COUNTER_ID = 0;
-    if (window.YM_COUNTER_ID) {
-      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-      m[i].l=1*new Date();
-      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-      (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+  <!-- Место под верификацию Яндекс.Вебмастер -->
+  <!-- <meta name="yandex-verification" content="ВАШ_КОД_ПРОВЕРКИ" /> -->
 
-      ym(window.YM_COUNTER_ID, "init", {
-        clickmap:true,
-        trackLinks:true,
-        accurateTrackBounce:true,
-        webvisor:true
-      });
-    }
-  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body id="top">
-  <!-- Шапка сайта -->
+<body>
+  <!-- Плавающая шапка -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#top" class="logo" aria-label="СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — На главную">
-        <span class="logo-mark" aria-hidden="true">
-          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M20 3L34 8.8V19.6C34 28.1 28 35.1 20 37.5C12 35.1 6 28.1 6 19.6V8.8L20 3Z" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
-            <path d="M20 7.2L30.2 11.5V19.4C30.2 25.8 25.9 31.1 20 33.1V7.2Z" fill="#638CA6"/>
-            <path d="M13.5 19.8L18.2 24.5L27 15.2" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <a href="#top" class="brand" aria-label="СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none">
+            <path
+              d="M20 3.5L33.5 8.8V19.6C33.5 28.1 27.7 34.4 20 37.2C12.3 34.4 6.5 28.1 6.5 19.6V8.8L20 3.5Z"
+              fill="#1E304A"
+              stroke="#8EB8D4"
+              stroke-width="1.6"
+            />
+            <path
+              d="M20 3.5L33.5 8.8V19.6C33.5 28.1 27.7 34.4 20 37.2V3.5Z"
+              fill="#638CA6"
+              fill-opacity="0.24"
+            />
+            <path
+              d="M14.2 20.2L18.2 24.1L26.2 15.8"
+              stroke="#FFFFFF"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
           </svg>
         </span>
-        <span class="logo-text">
-          <span class="logo-title">СБ</span>
-          <span class="logo-subtitle">СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
+        <span class="brand-text">
+          <span class="brand-title">СБ</span>
+          <span class="brand-sub">СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
         </span>
       </a>
 
-      <nav class="main-nav" aria-label="Основная навигация">
-        <ul class="nav-list">
-          <li><a href="#services" class="nav-link">Услуги</a></li>
-          <li><a href="#objects" class="nav-link">Направления</a></li>
-          <li><a href="#training" class="nav-link">Обучение</a></li>
-          <li><a href="#stages" class="nav-link">Этапы работы</a></li>
-          <li><a href="#faq" class="nav-link">Вопросы</a></li>
-          <li><a href="#contacts" class="nav-link">Контакты</a></li>
-        </ul>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#directions" class="nav-link">Направления</a>
+        <a href="#training" class="nav-link">Обучение</a>
+        <a href="#stages" class="nav-link">Этапы работы</a>
+        <a href="#faq" class="nav-link">Вопросы</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
       </nav>
 
       <div class="header-actions">
-        <a href="tel:+79081403390" class="header-phone" data-ym-goal="click_phone">
+        <a href="tel:+79081403390" class="header-phone" aria-label="Позвонить по номеру +7 (908) 140-33-90">
           <span class="header-phone-icon" aria-hidden="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-              <path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.99C20.57 21.03 20.14 21.05 19.7 21.05C10.48 21.05 3 13.57 3 4.35C3 3.91 3.02 3.48 3.06 3.05C3.12 2.49 3.57 2.05 4.13 2.05H7.13C7.62 2.05 8.04 2.41 8.11 2.9C8.22 3.68 8.43 4.44 8.72 5.16C8.86 5.51 8.76 5.91 8.48 6.17L6.93 7.72C8.32 10.42 10.58 12.68 13.28 14.07L14.83 12.52C15.09 12.24 15.49 12.14 15.84 12.28C16.56 12.57 17.32 12.78 18.1 12.89C18.59 12.96 18.95 13.38 18.95 13.87V16.92H22Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
             </svg>
           </span>
-          <span class="header-phone-info">
-            <span class="header-phone-number">+7 (908) 140-33-90</span>
-            <span class="header-phone-hours">Пн–Пт · 08:00–18:00</span>
+          <span class="header-phone-meta">
+            <span class="header-phone-num">+7 (908) 140-33-90</span>
+            <span class="header-phone-note">Пн–Пт · 08:00–18:00</span>
           </span>
         </a>
+
         <button
-          type="button"
           class="burger-btn"
           id="burgerBtn"
-          aria-label="Открыть меню навигации"
+          type="button"
+          aria-label="Открыть меню"
           aria-expanded="false"
           aria-controls="mobileMenu"
         >
           <span class="burger-lines" aria-hidden="true">
-            <span class="burger-line"></span>
-            <span class="burger-line"></span>
-            <span class="burger-line"></span>
+            <span></span>
+            <span></span>
+            <span></span>
           </span>
           <span class="burger-label">Меню</span>
         </button>
@@ -89,336 +94,499 @@
     </div>
   </header>
 
-  <!-- Полноэкранное меню -->
-  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Меню сайта">
-    <div class="mobile-menu-topbar">
-      <div class="container mobile-menu-topbar-inner">
-        <button type="button" class="mobile-menu-close" id="mobileMenuClose" aria-label="Закрыть меню">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </button>
-
-        <a href="#top" class="logo mobile-menu-logo" aria-label="СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — На главную">
-          <span class="logo-mark" aria-hidden="true">
-            <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M20 3L34 8.8V19.6C34 28.1 28 35.1 20 37.5C12 35.1 6 28.1 6 19.6V8.8L20 3Z" fill="#18263B" fill-opacity="0.08" stroke="#18263B" stroke-width="1.8" stroke-linejoin="round"/>
-              <path d="M20 7.2L30.2 11.5V19.4C30.2 25.8 25.9 31.1 20 33.1V7.2Z" fill="#638CA6"/>
-              <path d="M13.5 19.8L18.2 24.5L27 15.2" stroke="#18263B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Полноэкранное стильное меню (вне header из-за backdrop-filter) -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="container mega-menu-shell">
+      <div class="mega-menu-top">
+        <a href="#top" class="brand mobile-menu-brand" aria-label="СБ СТРАТЕГИИ БЕЗОПАСНОСТИ — на главную">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+              <path
+                d="M20 3.5L33.5 8.8V19.6C33.5 28.1 27.7 34.4 20 37.2C12.3 34.4 6.5 28.1 6.5 19.6V8.8L20 3.5Z"
+                fill="#1E304A"
+                stroke="#8EB8D4"
+                stroke-width="1.6"
+              />
+              <path
+                d="M14.2 20.2L18.2 24.1L26.2 15.8"
+                stroke="#FFFFFF"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
             </svg>
           </span>
-          <span class="logo-text">
-            <span class="logo-title">СБ</span>
-            <span class="logo-subtitle">СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
+          <span class="brand-text">
+            <span class="brand-title">СБ</span>
+            <span class="brand-sub">СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
           </span>
         </a>
+
+        <button
+          class="mega-close-btn"
+          id="menuCloseBtn"
+          type="button"
+          aria-label="Закрыть меню"
+        >
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
       </div>
-    </div>
 
-    <div class="container mobile-menu-inner">
-      <div class="mega-menu-layout">
-        <nav class="mega-menu-primary" aria-label="Основные разделы">
-          <ul class="mega-primary-list">
-            <li>
-              <a href="#services" class="mega-primary-link is-active" data-menu-panel="panel-services">Услуги</a>
-            </li>
-            <li>
-              <a href="#objects" class="mega-primary-link" data-menu-panel="panel-objects">Направления</a>
-            </li>
-            <li>
-              <a href="#stages" class="mega-primary-link" data-menu-panel="panel-stages">О компании</a>
-            </li>
-          </ul>
-
-          <ul class="mega-secondary-list">
-            <li><a href="#stages" class="mega-secondary-link">Этапы работы</a></li>
-            <li><a href="#faq" class="mega-secondary-link">Частые вопросы (FAQ)</a></li>
-            <li><a href="#contacts" class="mega-secondary-link">Контакты и реквизиты</a></li>
-          </ul>
-
-          <ul class="mega-tertiary-list">
-            <li><a href="privacy.html" class="mega-tertiary-link">Политика конфиденциальности</a></li>
-            <li><a href="mailto:inkot.abc@yandex.ru" class="mega-tertiary-link" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a></li>
-          </ul>
-        </nav>
-
-        <div class="mega-menu-subcolumns">
-          <div class="mega-subpanel is-active" id="panel-services">
-            <span class="mega-panel-caption">Услуги и документация</span>
-            <ul class="mega-sub-list">
-              <li><a href="#services" class="mega-sub-link is-highlighted">Паспорта безопасности и АТЗ</a></li>
-              <li><a href="#services" class="mega-sub-link">Разработка документации по ГО и ЧС</a></li>
-              <li><a href="#training" class="mega-sub-link">Выездное обучение персонала на объекте</a></li>
-              <li><a href="#services" class="mega-sub-link">Нормативная база и регламенты</a></li>
-            </ul>
+      <div class="mega-menu-grid">
+        <!-- Левая колонка: крупные разделы -->
+        <div class="mega-col-primary">
+          <div class="mega-primary-list" role="tablist" aria-label="Разделы сайта">
+            <a
+              href="#services"
+              class="mega-primary-link is-active"
+              data-mega-target="services"
+            >
+              Услуги
+            </a>
+            <a
+              href="#directions"
+              class="mega-primary-link"
+              data-mega-target="directions"
+            >
+              Направления
+            </a>
+            <a
+              href="#training"
+              class="mega-primary-link"
+              data-mega-target="training"
+            >
+              Выездное обучение
+            </a>
           </div>
 
-          <div class="mega-subpanel" id="panel-objects">
-            <span class="mega-panel-caption">Категории объектов</span>
-            <ul class="mega-sub-list">
-              <li><a href="#objects" class="mega-sub-link is-highlighted">Торговые и общественные объекты</a></li>
-              <li><a href="#objects" class="mega-sub-link">Гражданская оборона и защита от ЧС (ГО и ЧС)</a></li>
-              <li><a href="#objects" class="mega-sub-link">Административные и офисные здания</a></li>
-              <li><a href="#objects" class="mega-sub-link">Образовательные и медицинские учреждения</a></li>
-              <li><a href="#objects" class="mega-sub-link">Гостиницы, отели и спортивные комплексы</a></li>
-            </ul>
-          </div>
-
-          <div class="mega-subpanel" id="panel-stages">
-            <span class="mega-panel-caption">СБ СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
-            <ul class="mega-sub-list">
-              <li><a href="#stages" class="mega-sub-link is-highlighted">Опыт работы с 2018 года</a></li>
-              <li><a href="#stages" class="mega-sub-link">Работаем по всей территории РФ</a></li>
-              <li><a href="#stages" class="mega-sub-link">Порядок и этапы разработки</a></li>
-              <li><a href="#faq" class="mega-sub-link">Ответы на частые вопросы</a></li>
-              <li><a href="#contacts" class="mega-sub-link">Реквизиты и обратная связь</a></li>
-            </ul>
+          <div class="mega-secondary-list">
+            <a href="#stages" class="mega-secondary-link">Этапы работы</a>
+            <a href="#faq" class="mega-secondary-link">Частые вопросы</a>
+            <a href="#contacts" class="mega-secondary-link">Контакты</a>
+            <a href="privacy.html" class="mega-secondary-link">Политика конфиденциальности</a>
           </div>
         </div>
 
-        <aside class="mega-menu-card" aria-label="Быстрая связь и расчёт">
-          <span class="mega-card-eyebrow">Работаем по всей РФ · с 2018 года</span>
-          <h3 class="mega-card-title">Нужен расчёт или консультация?</h3>
-          <p class="mega-card-text">Пн–Пт: 08:00 – 18:00. Подскажем по срокам, требованиям и стоимости под ваш объект.</p>
-          <div class="mega-card-actions">
-            <button type="button" class="btn btn-steel btn-block" data-open-modal data-service="Расчёт стоимости" data-ym-goal="open_modal_mobile">
-              Заказать расчёт
-            </button>
-            <a href="tel:+79081403390" class="btn btn-outline-dark btn-block mega-phone-btn" data-ym-goal="click_phone_mobile">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.99C20.57 21.03 20.14 21.05 19.7 21.05C10.48 21.05 3 13.57 3 4.35C3 3.91 3.02 3.48 3.06 3.05C3.12 2.49 3.57 2.05 4.13 2.05H7.13C7.62 2.05 8.04 2.41 8.11 2.9C8.22 3.68 8.43 4.44 8.72 5.16C8.86 5.51 8.76 5.91 8.48 6.17L6.93 7.72C8.32 10.42 10.58 12.68 13.28 14.07L14.83 12.52C15.09 12.24 15.49 12.14 15.84 12.28C16.56 12.57 17.32 12.78 18.1 12.89C18.59 12.96 18.95 13.38 18.95 13.87V16.92H22Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              <span>+7 (908) 140-33-90</span>
+        <!-- Средняя колонка: подразделы выбранного направления -->
+        <div class="mega-col-sub">
+          <div class="mega-sub-panel is-active" data-mega-panel="services">
+            <span class="mega-sub-caption">Ключевые услуги</span>
+            <a href="#services" class="mega-sub-link" data-service-preset="Паспорт безопасности объекта">
+              Паспорта безопасности и АТЗ
+            </a>
+            <a href="#services" class="mega-sub-link" data-service-preset="Разработка документации по ГО и ЧС">
+              Разработка документации по ГО и ЧС
+            </a>
+            <a href="#services" class="mega-sub-link" data-service-preset="Нормативно-правовая консультация">
+              Нормативная база и регламенты
             </a>
           </div>
-        </aside>
+
+          <div class="mega-sub-panel" data-mega-panel="directions">
+            <span class="mega-sub-caption">Отраслевые решения</span>
+            <a href="#directions" class="mega-sub-link">Паспорта безопасности и АТЗ</a>
+            <a href="#directions" class="mega-sub-link">Документация по ГО и ЧС</a>
+            <a href="#directions" class="mega-sub-link">Объекты с массовым пребыванием людей</a>
+            <a href="#directions" class="mega-sub-link">Промышленные и коммерческие объекты</a>
+          </div>
+
+          <div class="mega-sub-panel" data-mega-panel="training">
+            <span class="mega-sub-caption">Практика на вашем объекте</span>
+            <a href="#training" class="mega-sub-link" data-service-preset="Выездное обучение персонала на объекте">
+              Обучение по гражданской обороне (ГО)
+            </a>
+            <a href="#training" class="mega-sub-link" data-service-preset="Выездное обучение персонала на объекте">
+              Действия при чрезвычайных ситуациях (ЧС)
+            </a>
+            <a href="#training" class="mega-sub-link" data-service-preset="Выездное обучение персонала на объекте">
+              Антитеррористическая защищённость (АТЗ)
+            </a>
+          </div>
+        </div>
+
+        <!-- Правая колонка: карточка расчёта и связи -->
+        <div class="mega-col-card">
+          <div class="mega-promo-card">
+            <span class="mega-promo-badge">Консультация и расчёт</span>
+            <h3 class="mega-promo-title">Оценим категорию объекта и стоимость документов</h3>
+            <p class="mega-promo-text">
+              Подготовим перечень обязательной документации по ПП РФ, ГО и ЧС, а также организуем выездное обучение персонала на вашем объекте.
+            </p>
+
+            <div class="mega-promo-actions">
+              <button
+                type="button"
+                class="btn btn-steel btn-block"
+                data-open-modal="Заказать расчёт (из меню)"
+              >
+                Заказать расчёт
+              </button>
+              <a href="tel:+79081403390" class="btn btn-outline-dark btn-block mega-phone-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Позвонить</span>
+                <span class="mega-phone-sep">·</span>
+                <span class="mega-phone-num">+7 (908) 140-33-90</span>
+              </a>
+            </div>
+
+            <div class="mega-promo-meta">
+              <span>Пн–Пт: 08:00 – 18:00 · Выезд по всей РФ</span>
+              <a href="mailto:inkot.abc@yandex.ru">inkot.abc@yandex.ru</a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-  <main>
-    <!-- Первый экран (Hero) -->
-    <section class="hero">
+  <main id="top">
+    <!-- Главный экран -->
+    <section class="hero-section">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="hero-overlay" aria-hidden="true"></div>
 
-      <div class="container hero-container">
-        <div class="hero-content reveal">
-          <p class="hero-kicker">СБ СТРАТЕГИИ БЕЗОПАСНОСТИ · Работаем с 2018 года по всей России</p>
+      <div class="container hero-content">
+        <div class="hero-copy">
           <h1 class="hero-title">
-            Разработка паспортов безопасности под ключ
+            Паспорта безопасности и документация по ГО и ЧС
           </h1>
           <p class="hero-subtitle">
-            Подготовка нормативной документации, обеспечение антитеррористической защищённости и разработка документов по ГО и ЧС с согласованием в государственных органах.
+            Профессиональная разработка, категорирование, выездное обучение персонала и сопровождение согласования документации в госорганах по всей России.
           </p>
-          <div class="hero-cta">
-            <button type="button" class="btn btn-steel btn-lg" data-open-modal data-service="Паспорт безопасности" data-ym-goal="open_modal_hero">
+
+          <div class="hero-actions">
+            <button
+              type="button"
+              class="btn btn-steel btn-lg"
+              data-open-modal="Заказать расчёт (первый экран)"
+            >
               Заказать расчёт
             </button>
-            <a href="tel:+79081403390" class="btn btn-glass btn-lg" data-ym-goal="click_phone_hero">
+            <a href="tel:+79081403390" class="btn btn-ghost-light btn-lg">
               Позвонить нам
             </a>
           </div>
         </div>
       </div>
 
-      <div class="hero-arch" aria-hidden="true">
-        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
-          <path d="M0,110 C420,10 1020,10 1440,110 L1440,110 L0,110 Z" fill="#F2F4F7"/>
+      <!-- Плавная арка перехода в светлую секцию -->
+      <div class="hero-curve" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,90 C480,0 960,0 1440,90 L1440,90 L0,90 Z" fill="#f7f9fb"></path>
         </svg>
       </div>
     </section>
 
-    <!-- Блок 3 выступающих карточек услуг -->
+    <!-- 3 выступающие белые карточки с фото-шапками -->
     <section class="overlap-cards-section" id="services">
       <div class="container">
         <div class="overlap-grid">
-          <article class="executive-card reveal">
-            <div class="executive-icon" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <circle cx="21" cy="21" r="14" stroke="#4D6B82" stroke-width="1.5"/>
-                <circle cx="21" cy="21" r="8.5" stroke="#4D6B82" stroke-width="1.5"/>
-                <circle cx="21" cy="21" r="3" stroke="#4D6B82" stroke-width="1.5"/>
-                <path d="M27.5 14.5L35 7M35 7H30.5M35 7V11.5" stroke="#4D6B82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
+          <!-- Карточка 1 -->
+          <article class="overlap-card">
+            <div class="overlap-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                alt="Паспорта безопасности и антитеррористическая защищённость объектов"
+                loading="lazy"
+              />
+              <span class="overlap-card-tag">АТЗ · ПП РФ</span>
             </div>
-            <h2 class="executive-card-title">Паспорта безопасности</h2>
-            <p class="executive-card-desc">
-              Разработка паспортов безопасности объектов и территорий, категорирование, обследование и согласование в госорганах по всей РФ.
-            </p>
-            <button type="button" class="btn btn-steel btn-card" data-open-modal data-service="Паспорта безопасности и антитеррористическая защищённость" data-ym-goal="order_service_passport">
-              Подробнее
-            </button>
+            <div class="overlap-card-body">
+              <div class="card-icon-line" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <circle cx="22" cy="22" r="14" stroke="#537992" stroke-width="1.7" />
+                  <circle cx="22" cy="22" r="8.5" stroke="#537992" stroke-width="1.7" />
+                  <circle cx="22" cy="22" r="3" fill="#537992" />
+                  <path d="M29.5 14.5L36 8M32 8H36V12" stroke="#537992" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h2 class="overlap-card-title">Паспорта безопасности</h2>
+              <p class="overlap-card-desc">
+                Разработка паспортов безопасности объектов и территорий, категорирование, обследование и согласование в госорганах по всей РФ.
+              </p>
+              <button
+                type="button"
+                class="btn btn-steel"
+                data-open-modal="Паспорта безопасности"
+              >
+                Подробнее
+              </button>
+            </div>
           </article>
 
-          <article class="executive-card reveal">
-            <div class="executive-icon" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <path d="M12 7H25L31 13V33C31 34.1 30.1 35 29 35H12C10.9 35 10 34.1 10 33V9C10 7.9 10.9 7 12 7Z" stroke="#4D6B82" stroke-width="1.5" stroke-linejoin="round"/>
-                <path d="M24 7V14H31" stroke="#4D6B82" stroke-width="1.5" stroke-linejoin="round"/>
-                <path d="M15 20H26M15 25H26M15 30H21" stroke="#4D6B82" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
+          <!-- Карточка 2 -->
+          <article class="overlap-card">
+            <div class="overlap-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80"
+                alt="Разработка пакета документации по ГО и ЧС и согласование в МЧС"
+                loading="lazy"
+              />
+              <span class="overlap-card-tag">ГО и ЧС · МЧС</span>
             </div>
-            <h2 class="executive-card-title">Документация по ГО и ЧС</h2>
-            <p class="executive-card-desc">
-              Разработка пакета документов по гражданской обороне и защите от ЧС: планы ГО и действий при ЧС, локальные приказы, положения и паспорта ПОО с согласованием в МЧС.
-            </p>
-            <button type="button" class="btn btn-steel btn-card" data-open-modal data-service="Разработка документации по ГО и ЧС" data-ym-goal="order_service_gochs">
-              Подробнее
-            </button>
+            <div class="overlap-card-body">
+              <div class="card-icon-line" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <path d="M13 8H26L32 14V35C32 36.1 31.1 37 30 37H13C11.9 37 11 36.1 11 35V10C11 8.9 11.9 8 13 8Z" stroke="#537992" stroke-width="1.7" stroke-linejoin="round" />
+                  <path d="M26 8V14H32" stroke="#537992" stroke-width="1.7" stroke-linejoin="round" />
+                  <path d="M16 21H27M16 26H27M16 31H22" stroke="#537992" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h2 class="overlap-card-title">Документация по ГО и ЧС</h2>
+              <p class="overlap-card-desc">
+                Разработка пакета документов по гражданской обороне и защите от ЧС: планы ГО и действий при ЧС, локальные приказы, положения и паспорта ПОО с согласованием в МЧС.
+              </p>
+              <button
+                type="button"
+                class="btn btn-steel"
+                data-open-modal="Разработка документации по ГО и ЧС"
+              >
+                Подробнее
+              </button>
+            </div>
           </article>
 
-          <article class="executive-card reveal">
-            <div class="executive-icon" aria-hidden="true">
-              <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
-                <circle cx="21" cy="21" r="6" stroke="#4D6B82" stroke-width="1.5"/>
-                <path d="M21 7V10.5M21 31.5V35M7 21H10.5M31.5 21H35M11.1 11.1L13.6 13.6M28.4 28.4L30.9 30.9M30.9 11.1L28.4 13.6M13.6 28.4L11.1 30.9" stroke="#4D6B82" stroke-width="1.5" stroke-linecap="round"/>
-                <circle cx="21" cy="21" r="10.5" stroke="#4D6B82" stroke-width="1.5" stroke-dasharray="3 3"/>
-              </svg>
+          <!-- Карточка 3 -->
+          <article class="overlap-card">
+            <div class="overlap-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80"
+                alt="Нормативно-правовая база и регламенты безопасности"
+                loading="lazy"
+              />
+              <span class="overlap-card-tag">100% по закону</span>
             </div>
-            <h2 class="executive-card-title">Нормативная база</h2>
-            <p class="executive-card-desc">
-              Оценка уязвимости, разработка регламентов, планов обеспечения безопасности и инструкций в строгом соответствии с требованиями закона.
-            </p>
-            <button type="button" class="btn btn-navy btn-card" data-open-modal data-service="Оценка уязвимости и нормативная документация" data-ym-goal="order_service_docs">
-              Подробнее
-            </button>
+            <div class="overlap-card-body">
+              <div class="card-icon-line" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 44 44" fill="none">
+                  <circle cx="22" cy="22" r="7" stroke="#537992" stroke-width="1.7" />
+                  <path d="M22 9V12M22 32V35M9 22H12M32 22H35M12.8 12.8L15 15M29 29L31.2 31.2M31.2 12.8L29 15M15 29L12.8 31.2" stroke="#537992" stroke-width="1.7" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h2 class="overlap-card-title">Нормативная база</h2>
+              <p class="overlap-card-desc">
+                Актуальные постановления Правительства РФ, приказы МЧС и методические рекомендации для прохождения проверок без штрафов.
+              </p>
+              <a href="#faq" class="btn btn-navy">Узнать больше</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Светлая секция «НАШ ПОДХОД И ЭТАПЫ РАБОТЫ» -->
+    <!-- Светлая секция «Этапы работы» -->
     <section class="focus-section" id="stages">
       <div class="container">
-        <div class="section-center-header reveal">
-          <span class="eyebrow-muted">НАШ ПОДХОД И ЭТАПЫ РАБОТЫ</span>
+        <div class="section-heading">
+          <span class="section-eyebrow">ПОРЯДОК РАБОТЫ И ЭКСПЕРТИЗА</span>
         </div>
 
-        <div class="focus-grid">
-          <article class="focus-item reveal">
-            <div class="focus-icon" aria-hidden="true">
-              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-                <path d="M8 26L18 16L22 20L29 11" stroke="#638CA6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M23 11H29V17" stroke="#638CA6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
+        <div class="focus-columns">
+          <div class="focus-col">
+            <div class="focus-step-head">
+              <span class="focus-step-num">01</span>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+                  <path d="M9 28L18 19L23 24L31 12" stroke="#628aa3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M25 12H31V18" stroke="#628aa3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
             </div>
-            <h3 class="focus-title">Опыт с 2018 года</h3>
-            <p class="focus-desc">
-              Успешно разрабатываем документацию и сопровождаем согласование для объектов по всей территории РФ.
+            <h3>Заявка и анализ</h3>
+            <p>
+              Определяем постановление Правительства РФ или требования МЧС для вашего объекта, уточняем категорию, состав документов по АТЗ или ГО и ЧС, сроки и бюджет.
             </p>
-            <button type="button" class="btn btn-subtle" data-open-modal data-service="Этап 1: Заявка и консультация">Подробнее</button>
-          </article>
+            <button
+              type="button"
+              class="btn btn-subtle"
+              data-open-modal="Этап 1: Заявка и анализ"
+            >
+              Оставить заявку
+            </button>
+          </div>
 
-          <article class="focus-item reveal">
-            <div class="focus-icon" aria-hidden="true">
-              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-                <path d="M20 6L10 20H18L16 30L26 16H18L20 6Z" fill="#638CA6"/>
-              </svg>
+          <div class="focus-col">
+            <div class="focus-step-head">
+              <span class="focus-step-num">02</span>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+                  <path d="M22 7L11 22H20L18 33L29 18H20L22 7Z" fill="#628aa3" />
+                </svg>
+              </div>
             </div>
-            <h3 class="focus-title">Короткие сроки</h3>
-            <p class="focus-desc">
-              Оперативный сбор исходных сведений, обследование объекта и подготовка полного пакета документов.
+            <h3>Обследование объекта</h3>
+            <p>
+              Проводим оценку уязвимости, инженерно-технической укреплённости, потенциальных рисков ЧС и формируем акт категорирования.
             </p>
-            <button type="button" class="btn btn-subtle" data-open-modal data-service="Уточнить сроки разработки">Подробнее</button>
-          </article>
+            <button
+              type="button"
+              class="btn btn-subtle"
+              data-open-modal="Этап 2: Обследование объекта"
+            >
+              Подробнее
+            </button>
+          </div>
 
-          <article class="focus-item reveal">
-            <div class="focus-icon" aria-hidden="true">
-              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-                <path d="M18 7C13.03 7 9 11.03 9 16C9 19.28 10.76 22.15 13.4 23.72C13.78 23.95 14 24.36 14 24.8V26H22V24.8C22 24.36 22.22 23.95 22.6 23.72C25.24 22.15 27 19.28 27 16C27 11.03 22.97 7 18 7Z" fill="#638CA6"/>
-                <path d="M14.5 29H21.5M15.5 31.5H20.5" stroke="#4D6B82" stroke-width="1.8" stroke-linecap="round"/>
-              </svg>
+          <div class="focus-col">
+            <div class="focus-step-head">
+              <span class="focus-step-num">03</span>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+                  <path d="M15 26H25M17 30H23M14 18C14 14.6863 16.6863 12 20 12C23.3137 12 26 14.6863 26 18C26 20.2 24.8 22.1 23 23.1V24H17V23.1C15.2 22.1 14 20.2 14 18Z" stroke="#628aa3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
             </div>
-            <h3 class="focus-title">До утверждения</h3>
-            <p class="focus-desc">
-              Берём на себя взаимодействие с ведомствами, отрабатываем замечания и доводим проект до подписи.
+            <h3>Разработка пакета</h3>
+            <p>
+              Готовим паспорт безопасности или комплект документации по ГО и ЧС (планы, приказы, инструкции, схемы эвакуации и взаимодействия).
             </p>
-            <button type="button" class="btn btn-subtle" data-open-modal data-service="Сопровождение согласования в госорганах">Подробнее</button>
-          </article>
+            <button
+              type="button"
+              class="btn btn-subtle"
+              data-open-modal="Этап 3: Разработка документации"
+            >
+              Заказать расчёт
+            </button>
+          </div>
 
-          <article class="focus-item reveal">
-            <div class="focus-icon" aria-hidden="true">
-              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-                <circle cx="18" cy="18" r="11" stroke="#638CA6" stroke-width="1.6"/>
-                <path d="M18 7V18L25.8 25.8" stroke="#638CA6" stroke-width="1.6"/>
-                <path d="M18 18L28.5 14.5" stroke="#638CA6" stroke-width="1.6"/>
-              </svg>
+          <div class="focus-col">
+            <div class="focus-step-head">
+              <span class="focus-step-num">04</span>
+              <div class="focus-icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+                  <circle cx="20" cy="20" r="11" stroke="#628aa3" stroke-width="2" />
+                  <path d="M20 20V9A11 11 0 0 1 30.2 24L20 20Z" fill="#628aa3" fill-opacity="0.28" stroke="#628aa3" stroke-width="2" />
+                </svg>
+              </div>
             </div>
-            <h3 class="focus-title">Точный расчёт</h3>
-            <p class="focus-desc">
-              Индивидуальная оценка стоимости без скрытых доплат под специфику вашего объекта или компании.
+            <h3>Согласование</h3>
+            <p>
+              Сопровождаем утверждение документов в МЧС, ФСБ, Росгвардии и органах исполнительной власти до получения всех подписей.
             </p>
-            <button type="button" class="btn btn-subtle" data-open-modal data-service="Индивидуальный расчёт стоимости">Подробнее</button>
-          </article>
+            <button
+              type="button"
+              class="btn btn-subtle"
+              data-open-modal="Этап 4: Согласование в госорганах"
+            >
+              Консультация
+            </button>
+          </div>
+        </div>
+
+        <!-- Визуальный баннер-плашка под этапами -->
+        <div class="stages-visual-strip">
+          <div class="stages-visual-photo">
+            <img
+              src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1000&q=80"
+              alt="Работа экспертов над проектной документацией по безопасности"
+              loading="lazy"
+            />
+          </div>
+          <div class="stages-visual-content">
+            <span class="stages-visual-kicker">Комплексный подход под ключ</span>
+            <h3>Берём на себя взаимодействие с ведомствами от первого запроса до утверждения</h3>
+            <p>
+              Вам не нужно самостоятельно изучать десятки приказов МЧС и постановлений Правительства. Мы запрашиваем исходные данные, готовим текстовые и графические разделы и устраняем любые замечания при проверке.
+            </p>
+            <div class="stages-visual-stats">
+              <div class="stages-stat">
+                <strong>от 10 дней</strong>
+                <span>срок подготовки комплекта документов</span>
+              </div>
+              <div class="stages-stat">
+                <strong>Вся РФ</strong>
+                <span>удалённая работа и выезд на объект</span>
+              </div>
+              <div class="stages-stat">
+                <strong>Гарантия</strong>
+                <span>сопровождение до финальной подписи</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Темно-синяя секция «НАПРАВЛЕНИЯ И ОБЪЕКТЫ» -->
-    <section class="dark-projects-section" id="objects">
+    <!-- Тёмно-синяя секция (Направления и объекты — фото не меняем) -->
+    <section class="projects-section" id="directions">
       <div class="container">
-        <div class="section-center-header reveal">
-          <h2 class="dark-section-title">НАПРАВЛЕНИЯ И ОБЪЕКТЫ</h2>
+        <div class="section-heading section-heading-light">
+          <span class="section-eyebrow">НАПРАВЛЕНИЯ И ОБЪЕКТЫ</span>
         </div>
 
         <div class="projects-grid">
-          <article class="project-card reveal">
+          <!-- Карточка проекта 1 -->
+          <article class="project-card">
             <div class="project-card-media">
               <img
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
-                alt="Торговые и общественные объекты"
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+                alt="Коммерческие и административные здания"
                 loading="lazy"
-                onerror="this.src='https://placehold.co/800x450/1b2d48/ffffff?text=Торговые+объекты'"
-              >
+              />
             </div>
             <div class="project-card-body">
-              <h3 class="project-card-title">Торговые и общественные объекты</h3>
-              <p class="project-card-desc">
-                Торговые центры, магазины, бизнес-центры, объекты сферы услуг и массового пребывания людей.
+              <h3>Паспорта безопасности и АТЗ</h3>
+              <p>
+                Категорирование объектов, составление актов обследования и разработка паспортов антитеррористической защищённости под ключ.
               </p>
-              <button type="button" class="btn btn-steel btn-card" data-open-modal data-object="Торговый или общественный объект" data-service="Паспорт безопасности" data-ym-goal="object_trade">
-                Рассчитать
+              <button
+                type="button"
+                class="btn btn-steel"
+                data-open-modal="Паспорта безопасности и АТЗ"
+              >
+                Подробнее
               </button>
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <!-- Карточка проекта 2 -->
+          <article class="project-card">
             <div class="project-card-media">
               <img
-                src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"
-                alt="Гражданская оборона и защита от ЧС"
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80"
+                alt="Разработка документации по гражданской обороне и защите от чрезвычайных ситуаций"
                 loading="lazy"
-                onerror="this.src='https://placehold.co/800x450/1b2d48/ffffff?text=Документация+ГО+и+ЧС'"
-              >
+              />
             </div>
             <div class="project-card-body">
-              <h3 class="project-card-title">Гражданская оборона и ЧС (ГО и ЧС)</h3>
-              <p class="project-card-desc">
-                Планы ГО, планы приведения в готовность, планы действий по предупреждению и ликвидации ЧС, локальные акты по 28-ФЗ и 68-ФЗ для организаций любой категории.
+              <h3>Документация по ГО и ЧС</h3>
+              <p>
+                Планы ГО и защиты населения, планы действий по предупреждению и ликвидации ЧС, приказы, положения и паспорта ПОО с согласованием.
               </p>
-              <button type="button" class="btn btn-steel btn-card" data-open-modal data-object="Документация по ГО и ЧС" data-service="Разработка документации по ГО и ЧС" data-ym-goal="object_gochs">
-                Рассчитать
+              <button
+                type="button"
+                class="btn btn-steel"
+                data-open-modal="Разработка документации по ГО и ЧС"
+              >
+                Подробнее
               </button>
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <!-- Карточка проекта 3 -->
+          <article class="project-card">
             <div class="project-card-media">
               <img
-                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80"
-                alt="Учреждения и организации"
+                src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80"
+                alt="Аналитика и нормативное сопровождение"
                 loading="lazy"
-                onerror="this.src='https://placehold.co/800x450/1b2d48/ffffff?text=Учреждения+и+организации'"
-              >
+              />
             </div>
             <div class="project-card-body">
-              <h3 class="project-card-title">Учреждения и организации</h3>
-              <p class="project-card-desc">
-                Административные здания, образовательные, медицинские учреждения, гостиницы и спортивные комплексы.
+              <h3>Объекты с массовым пребыванием</h3>
+              <p>
+                ТЦ, гостиницы, медучреждения, образовательные, спортивные и промышленные объекты: расчёт стоимости и сроков за 1 день.
               </p>
-              <button type="button" class="btn btn-steel btn-card" data-open-modal data-object="Организация или учреждение" data-service="Паспорт безопасности" data-ym-goal="object_org">
-                Рассчитать
+              <button
+                type="button"
+                class="btn btn-steel"
+                data-open-modal="Объекты с массовым пребыванием людей"
+              >
+                Подробнее
               </button>
             </div>
           </article>
@@ -426,80 +594,98 @@
       </div>
     </section>
 
-    <!-- Секция «Выездное обучение на объекте» -->
-    <section class="section section-white training-section" id="training">
+    <!-- Блок: Выездное обучение на объекте -->
+    <section class="training-section section-light" id="training">
       <div class="container">
-        <div class="training-card reveal">
-          <div class="training-content">
+        <div class="training-card">
+          <div class="training-main">
             <span class="training-badge">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
               </svg>
-              ВЫЕЗДНОЙ ФОРМАТ · ПРАКТИКА НА ВАШЕМ ОБЪЕКТЕ
+              Выездной формат · Практика на вашем объекте
             </span>
-            <h2 class="training-title">Выездное обучение персонала по ГО, ЧС и антитеррористической защищённости</h2>
+
+            <h2 class="training-title">
+              Выездное обучение персонала по ГО, ЧС и антитеррористической защищённости
+            </h2>
             <p class="training-desc">
-              Специалист приедет непосредственно на ваш объект и проведёт очный инструктаж, практическое занятие или тренировку для сотрудников и ответственных лиц с учётом реальной планировки и специфики вашей организации.
+              Проводим очные инструктажи, практические занятия и тренировки непосредственно на территории вашей организации — с привязкой к реальной планировке здания, системам оповещения и должностным обязанностям сотрудников.
             </p>
 
             <div class="training-topics">
               <div class="training-topic-item">
                 <div class="training-topic-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 3L20 6.5V12.5C20 17.5 16.5 21.5 12 23C7.5 21.5 4 17.5 4 12.5V6.5L12 3Z" stroke="#638CA6" stroke-width="1.8" stroke-linejoin="round"/>
-                    <path d="M9 12.5L11 14.5L15.5 10" stroke="#638CA6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537992" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                   </svg>
                 </div>
                 <div>
                   <strong>Гражданская оборона (ГО)</strong>
-                  <span>Вводные и регулярные инструктажи, порядок действий по сигналам оповещения и использование средств защиты.</span>
+                  <span>Вводные и плановые инструктажи, порядок действий по сигналам оповещения, использование средств индивидуальной защиты.</span>
                 </div>
               </div>
 
               <div class="training-topic-item">
                 <div class="training-topic-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <path d="M10.29 3.86L1.82 18A2 2 0 003.53 21H20.47A2 2 0 0022.18 18L13.71 3.86A2 2 0 0010.29 3.86Z" stroke="#638CA6" stroke-width="1.8" stroke-linejoin="round"/>
-                    <path d="M12 9V13M12 17H12.01" stroke="#638CA6" stroke-width="1.8" stroke-linecap="round"/>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537992" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
                   </svg>
                 </div>
                 <div>
                   <strong>Чрезвычайные ситуации (ЧС)</strong>
-                  <span>Отработка алгоритмов реагирования при авариях, пожарах и нештатных ситуациях, организация эвакуации персонала и посетителей.</span>
+                  <span>Алгоритмы реагирования при техногенных и природных ЧС, организация безопасной эвакуации и взаимодействие со службами.</span>
                 </div>
               </div>
 
               <div class="training-topic-item">
                 <div class="training-topic-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                    <circle cx="12" cy="12" r="9" stroke="#638CA6" stroke-width="1.8"/>
-                    <path d="M12 8V12L14.5 14.5" stroke="#638CA6" stroke-width="1.8" stroke-linecap="round"/>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#537992" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
                   </svg>
                 </div>
                 <div>
                   <strong>Антитеррористическая защищённость (АТЗ)</strong>
-                  <span>Действия персонала и охраны при обнаружении подозрительных предметов, угрозе совершения теракта и взаимодействии с экстренными службами.</span>
+                  <span>Действия охраны и персонала при обнаружении подозрительных предметов, угрозе теракта и проверка готовности объекта.</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <aside class="training-aside">
-            <div class="training-aside-card">
+          <aside class="training-aside-card">
+            <div class="training-aside-photo">
+              <img
+                src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80"
+                alt="Выездной инструктаж и обучение сотрудников на объекте"
+                loading="lazy"
+              />
+              <span class="training-aside-photo-badge">Очный выезд специалиста</span>
+            </div>
+
+            <div class="training-aside-body">
               <span class="training-aside-eyebrow">Формат проведения</span>
               <h3 class="training-aside-title">Приедем на ваш объект в удобное время</h3>
+
               <ul class="training-checklist">
-                <li>Адаптация программы под специфику и паспорт безопасности вашего объекта</li>
-                <li>Отработка практических действий прямо на рабочих местах</li>
-                <li>Рекомендации по ведению журналов инструктажей и подготовке к проверкам</li>
+                <li>Адаптируем программу под специфику вашего объекта и штат</li>
+                <li>Отрабатываем практические действия на реальных маршрутах эвакуации</li>
+                <li>Помогаем с оформлением журналов инструктажей и приказов для проверок</li>
+                <li>Доступно как отдельной услугой, так и вместе с разработкой документации</li>
               </ul>
+
               <div class="training-aside-actions">
-                <button type="button" class="btn btn-steel btn-block" data-open-modal data-service="Выездное обучение на объекте (ГО, ЧС, АТЗ)" data-object="Выездное обучение персонала на объекте" data-ym-goal="open_modal_training">
+                <button
+                  type="button"
+                  class="btn btn-steel btn-block"
+                  data-open-modal="Выездное обучение персонала на объекте"
+                >
                   Заказать выездное обучение
                 </button>
-                <a href="tel:+79081403390" class="btn btn-outline-dark btn-block" data-ym-goal="click_phone_training">
+                <a href="tel:+79081403390" class="btn btn-outline-dark btn-block">
                   Обсудить по телефону
                 </a>
               </div>
@@ -509,365 +695,316 @@
       </div>
     </section>
 
-    <!-- Блок «Частые вопросы (FAQ)» -->
-    <section class="section section-light" id="faq">
-      <div class="container">
-        <div class="faq-layout">
-          <div class="faq-intro reveal">
-            <span class="eyebrow-muted">ЧАСТЫЕ ВОПРОСЫ</span>
-            <h2 class="section-title">Ответы на популярные вопросы</h2>
-            <p class="section-subtitle">
-              Кратко отвечаем на частые вопросы заказчиков по разработке, срокам и согласованию документации.
-            </p>
-            <div class="faq-callout">
-              <strong>Нужна консультация специалиста?</strong>
-              <p>Позвоните нам или оставьте заявку — ответим на вопросы и рассчитаем стоимость.</p>
-              <div class="faq-callout-actions">
-                <button type="button" class="btn btn-steel btn-sm" data-open-modal data-service="Консультация специалиста" data-ym-goal="open_modal_faq">Оставить заявку</button>
-                <a href="tel:+79081403390" class="btn btn-outline-dark btn-sm" data-ym-goal="click_phone_faq">Позвонить</a>
-              </div>
+    <!-- Дополнительная секция: Частые вопросы (FAQ) с тематическим фото -->
+    <section class="faq-section section-light" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="section-eyebrow">ИНФОРМАЦИЯ И ОТВЕТЫ</span>
+          <h2 class="section-title">Частые вопросы по паспортам безопасности и ГО и ЧС</h2>
+          <p class="section-lead">
+            Собрали ключевые ответы о категорировании объектов, составе документации по ГО и ЧС и проведении выездного обучения персонала.
+          </p>
+
+          <div class="faq-visual-card">
+            <img
+              src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80"
+              alt="Экспертная консультация по требованиям МЧС и Росгвардии"
+              loading="lazy"
+            />
+            <div class="faq-visual-caption">
+              <strong>Бесплатный разбор вашего объекта</strong>
+              <span>Подскажем, какие документы обязательны по закону именно для вашей организации</span>
             </div>
           </div>
 
-          <div class="faq-list reveal" id="faqAccordion">
-            <div class="faq-item is-open">
-              <button
-                type="button"
-                class="faq-question"
-                aria-expanded="true"
-                aria-controls="faq-answer-1"
-                id="faq-btn-1"
-              >
-                <span>В каких регионах работает СБ СТРАТЕГИИ БЕЗОПАСНОСТИ?</span>
-                <span class="faq-chevron" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-              </button>
-              <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1">
-                <div class="faq-answer-inner">
-                  <p>
-                    Мы работаем по всей территории Российской Федерации, выстраивая удобный формат взаимодействия и сопровождения под конкретный объект и регион.
-                  </p>
-                </div>
-              </div>
-            </div>
+          <button
+            type="button"
+            class="btn btn-steel"
+            data-open-modal="Консультация эксперта (FAQ)"
+          >
+            Задать свой вопрос
+          </button>
+        </div>
 
-            <div class="faq-item">
-              <button
-                type="button"
-                class="faq-question"
-                aria-expanded="false"
-                aria-controls="faq-answer-2"
-                id="faq-btn-2"
-              >
-                <span>Помогаете ли вы с согласованием и утверждением документов?</span>
-                <span class="faq-chevron" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-              </button>
-              <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2" hidden>
-                <div class="faq-answer-inner">
-                  <p>
-                    Да, мы сопровождаем подготовку и согласование документов в государственных органах, помогаем отрабатывать замечания и доводить задачу до результата.
-                  </p>
-                </div>
-              </div>
+        <div class="faq-list" id="faqList">
+          <article class="faq-item is-open">
+            <button class="faq-question" type="button" aria-expanded="true">
+              <span>Кому необходимо оформлять паспорт безопасности объекта?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Обязанность устанавливается профильными постановлениями Правительства РФ для объектов с массовым пребыванием людей (от 50 человек), торговых центров, гостиниц, медицинских, образовательных, культурных, спортивных и промышленных объектов.
+              </p>
             </div>
+          </article>
 
-            <div class="faq-item">
-              <button
-                type="button"
-                class="faq-question"
-                aria-expanded="false"
-                aria-controls="faq-answer-3"
-                id="faq-btn-3"
-              >
-                <span>Как узнать стоимость и сроки под мой объект?</span>
-                <span class="faq-chevron" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-              </button>
-              <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3" hidden>
-                <div class="faq-answer-inner">
-                  <p>
-                    Нажмите «Оставить заявку» или позвоните по телефону <strong>+7 (908) 140-33-90</strong> — специалист уточнит вводные данные и предложит оптимальный вариант по срокам и цене.
-                  </p>
-                </div>
-              </div>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Какие документы по ГО и ЧС должны быть в организации?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                В зависимости от категории организации и численности персонала разрабатываются: локальные приказы и положения по ГО и ЧС, программы вводного инструктажа и курсового обучения, план действий по предупреждению и ликвидации ЧС, план гражданской обороны и приведения в готовность ГО, а также паспорт безопасности потенциально опасного объекта (ПОО).
+              </p>
             </div>
-          </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Как проходит выездное обучение на объекте?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Специалист приезжает на вашу территорию в согласованное время, проводит занятие по гражданской обороне, действиям при ЧС и антитеррористической защищённости с учётом специфики объекта, помогает отработать действия персонала и корректно зафиксировать инструктаж в документах.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Как формируется стоимость и сроки разработки документов?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Цена и сроки зависят от площади, назначения объекта, наличия категории по ГО и количества ведомств, с которыми требуется согласование. Точный расчёт мы предоставляем в течение одного рабочего дня после первичной консультации.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Блок быстрой связи перед подвалом -->
-    <section class="section section-white quick-cta-section" id="request-form">
-      <div class="container">
-        <div class="quick-cta-box reveal">
-          <div class="quick-cta-content">
-            <span class="eyebrow-light">СБ СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
-            <h2 class="quick-cta-title">Оставьте заявку или позвоните нам напрямую</h2>
-            <p class="quick-cta-desc">
-              Откроется удобное всплывающее окно заявки с указанием телефона и почты — мы свяжемся с вами и поможем решить задачу.
-            </p>
-          </div>
-          <div class="quick-cta-actions">
-            <div class="quick-cta-buttons">
-              <button type="button" class="btn btn-steel btn-lg" data-open-modal data-service="Расчёт стоимости и сроков" data-ym-goal="open_modal_bottom_cta">
-                Оставить заявку
-              </button>
-              <a href="tel:+79081403390" class="btn btn-glass btn-lg" data-ym-goal="click_phone_bottom_cta">
-                Позвонить
-              </a>
-            </div>
-            <div class="request-direct">
-              <a href="tel:+79081403390" data-ym-goal="click_phone_direct">+7 (908) 140-33-90</a>
-              <span>·</span>
-              <a href="mailto:inkot.abc@yandex.ru" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a>
-            </div>
-          </div>
+    <!-- Дополнительная секция: Призыв к действию с визуальным фоном -->
+    <section class="cta-band" id="contacts">
+      <div class="container cta-band-inner">
+        <div class="cta-band-content">
+          <span class="cta-band-eyebrow">Готовы приступить к работе</span>
+          <h2>Получите расчёт стоимости и перечень документов для вашего объекта</h2>
+          <p>
+            Оставьте заявку или свяжитесь с нами напрямую — проанализируем объект и предложим оптимальное решение по АТЗ, ГО и ЧС или выездному обучению.
+          </p>
+        </div>
+        <div class="cta-band-actions">
+          <button
+            type="button"
+            class="btn btn-steel btn-lg"
+            data-open-modal="Заказать расчёт (блок контактов)"
+          >
+            Оставить заявку
+          </button>
+          <a href="tel:+79081403390" class="btn btn-outline-dark btn-lg cta-phone-btn">
+            +7 (908) 140-33-90
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Подвал (Footer) -->
-  <footer class="site-footer" id="contacts">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#top" class="logo logo-footer">
-            <span class="logo-mark" aria-hidden="true">
-              <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M20 3L34 8.8V19.6C34 28.1 28 35.1 20 37.5C12 35.1 6 28.1 6 19.6V8.8L20 3Z" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
-                <path d="M20 7.2L30.2 11.5V19.4C30.2 25.8 25.9 31.1 20 33.1V7.2Z" fill="#638CA6"/>
-                <path d="M13.5 19.8L18.2 24.5L27 15.2" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </span>
-            <span class="logo-text">
-              <span class="logo-title">СБ</span>
-              <span class="logo-subtitle">СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
-            </span>
-          </a>
-          <p class="footer-about">
-            Разработка паспортов безопасности, документации по ГО и ЧС и нормативных регламентов по всей России с 2018 года.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Навигация</h3>
-          <ul class="footer-links">
-            <li><a href="#services">Услуги</a></li>
-            <li><a href="#objects">Направления</a></li>
-            <li><a href="#training">Выездное обучение</a></li>
-            <li><a href="#stages">Этапы работы</a></li>
-            <li><a href="#faq">Вопросы</a></li>
-            <li><a href="privacy.html">Политика конфиденциальности</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Контакты</h3>
-          <ul class="footer-contacts">
-            <li>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.99C20.57 21.03 20.14 21.05 19.7 21.05C10.48 21.05 3 13.57 3 4.35C3 3.91 3.02 3.48 3.06 3.05C3.12 2.49 3.57 2.05 4.13 2.05H7.13C7.62 2.05 8.04 2.41 8.11 2.9C8.22 3.68 8.43 4.44 8.72 5.16C8.86 5.51 8.76 5.91 8.48 6.17L6.93 7.72C8.32 10.42 10.58 12.68 13.28 14.07L14.83 12.52C15.09 12.24 15.49 12.14 15.84 12.28C16.56 12.57 17.32 12.78 18.1 12.89C18.59 12.96 18.95 13.38 18.95 13.87V16.92H22Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <a href="tel:+79081403390" data-ym-goal="click_phone_footer">+7 (908) 140-33-90</a>
-            </li>
-            <li>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              <a href="mailto:inkot.abc@yandex.ru" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a>
-            </li>
-            <li>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              <span>Пн–Пт: 08:00 – 18:00</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Реквизиты и связь</h3>
-          <ul class="footer-requisites">
-            <li><strong>СБ СТРАТЕГИИ БЕЗОПАСНОСТИ</strong></li>
-            <li>Телефон: <a href="tel:+79081403390">+7 (908) 140-33-90</a></li>
-            <li>E-mail: <a href="mailto:inkot.abc@yandex.ru" data-open-modal data-service="Обращение по электронной почте" data-ym-goal="click_email_mobile">inkot.abc@yandex.ru</a></li>
-            <li>География: вся территория РФ</li>
-            <li><a href="privacy.html">Политика конфиденциальности</a></li>
-          </ul>
-        </div>
+  <!-- Футер в фирменном тёмно-синем стиле -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+              <path
+                d="M20 3.5L33.5 8.8V19.6C33.5 28.1 27.7 34.4 20 37.2C12.3 34.4 6.5 28.1 6.5 19.6V8.8L20 3.5Z"
+                fill="#1E304A"
+                stroke="#8EB8D4"
+                stroke-width="1.6"
+              />
+              <path
+                d="M20 3.5L33.5 8.8V19.6C33.5 28.1 27.7 34.4 20 37.2V3.5Z"
+                fill="#638CA6"
+                fill-opacity="0.24"
+              />
+              <path
+                d="M14.2 20.2L18.2 24.1L26.2 15.8"
+                stroke="#FFFFFF"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">СБ</span>
+            <span class="brand-sub">СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
+          </span>
+        </a>
+        <p>
+          Профессиональная разработка паспортов безопасности объектов (АТЗ), документации по ГО и ЧС, выездное обучение персонала и сопровождение согласования в госорганах.
+        </p>
       </div>
 
-      <div class="footer-bottom">
-        <p>© 2026 СБ СТРАТЕГИИ БЕЗОПАСНОСТИ. Все права защищены.</p>
-        <p class="footer-note"><a href="privacy.html">Политика конфиденциальности</a> · Информация носит справочный характер и не является публичной офертой.</p>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <a href="#services">Услуги</a>
+        <a href="#stages">Этапы работы</a>
+        <a href="#directions">Направления</a>
+        <a href="#training">Выездное обучение</a>
+        <a href="#faq">Частые вопросы</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
       </div>
+
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <a href="tel:+79081403390">+7 (908) 140-33-90</a>
+        <a href="mailto:inkot.abc@yandex.ru">inkot.abc@yandex.ru</a>
+        <span>Режим работы: Пн–Пт, 08:00 – 18:00</span>
+        <span>Работаем по всей Российской Федерации</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> СБ СТРАТЕГИИ БЕЗОПАСНОСТИ. Все права защищены.</span>
+      <a href="privacy.html">Политика обработки персональных данных</a>
     </div>
   </footer>
 
-  <!-- Всплывающее модальное окно заявки -->
-  <div class="modal-backdrop" id="requestModal" role="dialog" aria-modal="true" aria-labelledby="requestModalTitle" hidden>
-    <div class="modal-dialog modal-dialog-form">
-      <button type="button" class="modal-close" id="requestModalClose" aria-label="Закрыть окно заявки">×</button>
+  <!-- Модальное окно заявки -->
+  <div class="modal-backdrop" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Закрыть окно">
+        ×
+      </button>
 
-      <div id="requestFormView">
-        <span class="modal-badge">СБ СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
-        <h3 class="modal-title" id="requestModalTitle">Оставьте заявку</h3>
-        <p class="modal-subtitle">
-          Укажите телефон и электронную почту — мы свяжемся с вами для уточнения деталей и расчёта.
+      <div class="modal-header">
+        <span class="section-eyebrow">СБ СТРАТЕГИИ БЕЗОПАСНОСТИ</span>
+        <h3 id="modalTitle">Заказать расчёт стоимости</h3>
+        <p id="modalSubtitle">
+          Оставьте контакты — специалист свяжется с вами, уточнит параметры объекта и подготовит расчёт.
         </p>
-
-        <form id="contactForm" novalidate>
-          <div class="selected-service-banner" id="selectedServiceBanner" hidden>
-            <div>
-              <span class="selected-service-label">Выбранная услуга:</span>
-              <strong id="selectedServiceText"></strong>
-            </div>
-            <button type="button" class="selected-service-clear" id="clearSelectedService" aria-label="Сбросить выбранную услугу">×</button>
-            <input type="hidden" name="selectedService" id="selectedServiceInput" value="">
-          </div>
-
-          <div class="form-group">
-            <label for="clientName" class="form-label">Ваше имя</label>
-            <input
-              type="text"
-              id="clientName"
-              name="name"
-              class="form-control"
-              placeholder="Например, Алексей"
-              autocomplete="name"
-            >
-            <span class="form-error" id="nameError" aria-live="polite"></span>
-          </div>
-
-          <div class="form-group">
-            <label for="clientPhone" class="form-label">Телефон <span class="required-mark">*</span></label>
-            <input
-              type="tel"
-              id="clientPhone"
-              name="phone"
-              class="form-control"
-              placeholder="+7 (908) 140-33-90"
-              autocomplete="tel"
-              required
-            >
-            <span class="form-error" id="phoneError" aria-live="polite"></span>
-          </div>
-
-          <div class="form-group">
-            <label for="clientEmail" class="form-label">Электронная почта <span class="required-mark">*</span></label>
-            <input
-              type="email"
-              id="clientEmail"
-              name="email"
-              class="form-control"
-              placeholder="name@company.ru"
-              autocomplete="email"
-              required
-            >
-            <span class="form-error" id="emailError" aria-live="polite"></span>
-          </div>
-
-          <div class="form-group">
-            <label for="objectType" class="form-label">Направление / тип объекта</label>
-            <div class="select-wrapper">
-              <select id="objectType" name="objectType" class="form-control">
-                <option value="">Выберите направление или объект</option>
-                <option value="Паспорт безопасности / АТЗ">Паспорт безопасности / АТЗ</option>
-                <option value="Документация по ГО и ЧС">Документация по ГО и ЧС</option>
-                <option value="Выездное обучение персонала на объекте">Выездное обучение персонала на объекте</option>
-                <option value="Торговый или общественный объект">Торговый или общественный объект</option>
-                <option value="Организация или учреждение">Организация или учреждение</option>
-                <option value="Другой объект или задача">Другой объект или задача</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-check">
-            <input type="checkbox" id="consentCheck" name="consent" class="form-checkbox" checked>
-            <label for="consentCheck" class="form-check-label">
-              Я согласен на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a>.
-            </label>
-          </div>
-          <span class="form-error" id="consentError" aria-live="polite"></span>
-
-          <button type="submit" class="btn btn-steel btn-lg btn-block" data-ym-goal="submit_request_form">Отправить заявку</button>
-        </form>
       </div>
 
-      <div id="requestSuccessView" class="modal-success" hidden>
-        <div class="modal-icon" aria-hidden="true">
-          <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
-            <path d="M5 12.5L9.5 17L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+      <form class="modal-form" id="leadForm" novalidate>
+        <input type="hidden" id="leadSource" name="source" value="Общая заявка" />
+
+        <div class="form-group">
+          <label for="clientName">Ваше имя *</label>
+          <input
+            type="text"
+            id="clientName"
+            name="name"
+            placeholder="Например, Алексей"
+            required
+          />
+          <small class="field-error" id="nameError"></small>
         </div>
-        <h3 class="modal-title">Заявка отправлена</h3>
-        <p class="modal-text">
-          Спасибо за обращение в СБ СТРАТЕГИИ БЕЗОПАСНОСТИ! Специалист свяжется с вами в ближайшее рабочее время.
-        </p>
-        <div class="modal-summary" id="modalSummary"></div>
-        <button type="button" class="btn btn-steel btn-block" id="modalDoneBtn">Закрыть</button>
-      </div>
+
+        <div class="form-group">
+          <label for="clientPhone">Телефон *</label>
+          <input
+            type="tel"
+            id="clientPhone"
+            name="phone"
+            placeholder="+7 (999) 000-00-00"
+            required
+          />
+          <small class="field-error" id="phoneError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="clientService">Направление услуги</label>
+          <select id="clientService" name="service">
+            <option value="Паспорт безопасности объекта">Паспорт безопасности объекта</option>
+            <option value="Разработка документации по ГО и ЧС">Разработка документации по ГО и ЧС</option>
+            <option value="Выездное обучение персонала на объекте">Выездное обучение персонала на объекте</option>
+            <option value="Категорирование и обследование">Категорирование и обследование</option>
+            <option value="Сопровождение согласования в госорганах">Сопровождение согласования в госорганах</option>
+          </select>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="privacyAgree" checked required />
+          <span>
+            Я согласен на обработку персональных данных в соответствии с
+            <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности</a>.
+          </span>
+        </label>
+        <small class="field-error" id="agreeError"></small>
+
+        <button type="submit" class="btn btn-steel btn-block btn-lg" id="submitLeadBtn">
+          Отправить заявку
+        </button>
+
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
     </div>
   </div>
 
-  <!-- Всплывающий виджет онлайн-чата с менеджером -->
+  <!-- Онлайн-чат / виджет консультанта -->
   <div class="chat-widget" id="chatWidget">
-    <div class="chat-greeting-bubble" id="chatGreeting" role="button" tabindex="0" aria-label="Открыть чат с менеджером">
-      <button type="button" class="chat-greeting-close" id="chatGreetingClose" aria-label="Скрыть приветствие">×</button>
-      <div class="chat-greeting-head">
-        <span class="chat-online-dot" aria-hidden="true"></span>
-        <strong>СБ СТРАТЕГИИ БЕЗОПАСНОСТИ</strong>
+    <div class="chat-bubble-prompt" id="chatPrompt">
+      <button type="button" class="prompt-close" id="closePromptBtn" aria-label="Скрыть подсказку">×</button>
+      <div class="prompt-title">
+        <span class="online-dot"></span> СБ СТРАТЕГИИ БЕЗОПАСНОСТИ
       </div>
-      <p>Здравствуйте! Подсказать по услугам, срокам или расчёту стоимости? Напишите ваш вопрос — помогу разобраться.</p>
+      <p>Здравствуйте! Подсказать по паспортам безопасности, документации ГО и ЧС или выездному обучению?</p>
     </div>
 
-    <section class="chat-window" id="chatWindow" aria-label="Онлайн-чат с менеджером" hidden>
-      <div class="chat-header">
-        <div class="chat-agent">
-          <div class="chat-avatar" aria-hidden="true">СБ</div>
-          <div>
-            <div class="chat-agent-name">Менеджер · СБ Стратегии безопасности</div>
-            <div class="chat-agent-status"><span class="chat-online-dot"></span> Онлайн · готовы помочь</div>
-          </div>
+    <div class="chat-window" id="chatWindow" aria-hidden="true">
+      <div class="chat-window-header">
+        <div>
+          <strong>Онлайн-консультант СБ</strong>
+          <span>Отвечаем в рабочее время за 2 минуты</span>
         </div>
-        <button type="button" class="chat-minimize" id="chatMinimizeBtn" aria-label="Свернуть чат">×</button>
+        <button type="button" class="chat-close" id="closeChatBtn" aria-label="Закрыть чат">×</button>
       </div>
 
-      <div class="chat-messages" id="chatMessages" aria-live="polite">
+      <div class="chat-messages" id="chatMessages">
         <div class="chat-msg chat-msg-bot">
-          <p>Здравствуйте! Помогу подобрать решение по паспортам безопасности, АТЗ или разработке документации по ГО и ЧС. Какие у вас вопросы?</p>
-          <span class="chat-msg-time">Только что</span>
+          Добрый день! Напишите тип вашего объекта или вопрос — подскажем состав документов по АТЗ, ГО и ЧС или формат выездного обучения.
         </div>
       </div>
 
-      <div class="chat-quick-replies" id="chatQuickReplies">
-        <button type="button" class="chat-chip" data-reply="Подсказать по стоимости">Стоимость</button>
-        <button type="button" class="chat-chip" data-reply="Какие сроки и этапы работы?">Сроки</button>
-        <button type="button" class="chat-chip" data-reply="Нужна консультация по заявке">Заявка</button>
+      <div class="chat-quick-actions">
+        <button type="button" class="quick-chip" data-chat-topic="Узнать стоимость паспорта безопасности">
+          Стоимость паспорта
+        </button>
+        <button type="button" class="quick-chip" data-chat-topic="Документация по ГО и ЧС">
+          Документы ГО и ЧС
+        </button>
+        <button type="button" class="quick-chip" data-chat-topic="Выездное обучение на объекте">
+          Выездное обучение
+        </button>
       </div>
 
       <form class="chat-input-form" id="chatForm">
         <input
           type="text"
           id="chatInput"
-          class="chat-input"
-          placeholder="Напишите ваш вопрос..."
+          placeholder="Введите ваш вопрос..."
           autocomplete="off"
-          aria-label="Сообщение менеджеру"
-        >
-        <button type="submit" class="chat-send-btn" aria-label="Отправить сообщение">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </button>
+        />
+        <button type="submit" aria-label="Отправить сообщение">➤</button>
       </form>
-    </section>
+    </div>
 
-    <button type="button" class="chat-toggle-btn" id="chatToggleBtn" aria-label="Открыть чат с менеджером" aria-expanded="false" aria-controls="chatWindow" data-ym-goal="open_chat">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0035 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+    <button
+      type="button"
+      class="chat-launcher"
+      id="chatLauncher"
+      aria-label="Открыть онлайн-чат"
+      aria-expanded="false"
+    >
       <span class="chat-badge" id="chatBadge">1</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M21 11.5C21 16.1944 16.9706 20 12 20C10.3519 20 8.8077 19.5818 7.47963 18.8516L3 20L4.28783 16.0574C3.47069 14.7364 3 13.1731 3 11.5C3 6.80558 7.02944 3 12 3C16.9706 3 21 6.80558 21 11.5Z"
+          stroke="white"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
     </button>
   </div>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
