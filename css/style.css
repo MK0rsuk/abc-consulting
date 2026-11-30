@@ -657,6 +657,20 @@ flex-direction: column;
 gap: 10px;
 }
 
+.mega-phone-btn {
+white-space: nowrap;
+padding-left: 16px;
+padding-right: 16px;
+font-size: 0.9rem;
+font-weight: 600;
+color: var(--bg-dark);
+}
+
+.mega-phone-btn svg {
+color: var(--steel);
+flex-shrink: 0;
+}
+
 /* Первый экран (Hero) */
 .hero {
 position: relative;
@@ -1953,10 +1967,6 @@ gap: 10px;
 
 .header-actions {
 gap: 8px;
-}
-
-.header-actions [data-open-modal] {
-display: none;
 }
 
 .logo {
