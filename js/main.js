@@ -153,7 +153,7 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.remove("modal-open");
   };
 
-  // Делегирование кликов для всех кнопок открытия модального окна (работает для любых кнопок на странице)
+  // Делегирование кликов для всех кнопок открытия модального окна
   document.addEventListener("click", (event) => {
     const openTrigger = event.target.closest("[data-open-modal]");
     if (openTrigger) {
@@ -276,7 +276,6 @@ document.addEventListener("DOMContentLoaded", () => {
         source: leadSourceInput ? leadSourceInput.value : "Сайт СБ"
       };
 
-      // Определяем, запущен ли сайт на статическом хостинге (GitHub Pages / локально)
       const isStaticPreview =
         window.location.hostname.endsWith("github.io") ||
         window.location.hostname === "localhost" ||
@@ -301,8 +300,8 @@ document.addEventListener("DOMContentLoaded", () => {
           });
 
           const result = await response.json().catch(() => ({}));
-          if (!response.ok || result.success === false) {
-            throw new Error(result.message || "Ошибка отправки");
+          if (!response.ok || result.ok === false || result.success === false) {
+            throw new Error(result.error || result.message || "Ошибка отправки");
           }
 
           if (formStatus) {
